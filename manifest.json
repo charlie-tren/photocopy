@@ -1334,6 +1334,19 @@
       "image_distance": 22.6,
       "seed_text": 0.1267,
       "seed_image": 34
+    },
+    {
+      "frame": 103,
+      "date": "2026-11-30",
+      "image": "assets/img/f0103.jpg",
+      "alt": "A crocheted doll with a white stitched face, black bead eyes and a embroidered smile, standing on a flat surface.",
+      "from": 102,
+      "caption": "A crocheted doll with a white stitched face, black bead eyes and a embroidered smile, standing on a flat surface. A red crocheted coat with a cream scalloped edge, attached cowl, two front fastenings and two patch pockets, over navy crocheted trousers, white mittens and mustard-coloured crocheted boots. A plain cream-walled corner of a room, with the doll standing on a matching cream surface that meets the walls. Soft, low-contrast, warm white light from the front, casting almost no shadow. Crocheted cotton-type thread, glossy plastic buttons, black glass or plastic eyes, and stuffing fill beneath the stitches.",
+      "anomaly": "A small white three-lobed propeller-shaped appliqué stitched onto the red coat's chest above the right pocket.",
+      "text": 0.3324,
+      "image_distance": 24.2,
+      "seed_text": 0.0663,
+      "seed_image": 27
     }
   ]
 }

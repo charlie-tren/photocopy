@@ -1,0 +1,24 @@
+{
+  "n": 103,
+  "date": "2026-11-30",
+  "withheld": "posture",
+  "description": {
+    "subject": "A crocheted doll with a white stitched face, black bead eyes and a embroidered smile, standing on a flat surface.",
+    "covering": "A red crocheted coat with a cream scalloped edge, attached cowl, two front fastenings and two patch pockets, over navy crocheted trousers, white mittens and mustard-coloured crocheted boots.",
+    "posture": "",
+    "setting": "A plain cream-walled corner of a room, with the doll standing on a matching cream surface that meets the walls.",
+    "light": "Soft, low-contrast, warm white light from the front, casting almost no shadow.",
+    "materials": "Crocheted cotton-type thread, glossy plastic buttons, black glass or plastic eyes, and stuffing fill beneath the stitches.",
+    "anomaly": "A small white three-lobed propeller-shaped appliqué stitched onto the red coat's chest above the right pocket."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted doll with a white stitched face, black bead eyes and a embroidered smile, standing on a flat surface., wearing A red crocheted coat with a cream scalloped edge, attached cowl, two front fastenings and two patch pockets, over navy crocheted trousers, white mittens and mustard-coloured crocheted boots.. A plain cream-walled corner of a room, with the doll standing on a matching cream surface that meets the walls. Light: Soft, low-contrast, warm white light from the front, casting almost no shadow. Materials: Crocheted cotton-type thread, glossy plastic buttons, black glass or plastic eyes, and stuffing fill beneath the stitches. A small white three-lobed propeller-shaped appliqué stitched onto the red coat's chest above the right pocket. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0103.jpg",
+  "dhash": "2637591572669762828",
+  "reading": {
+    "text": 0.3324,
+    "image": 24.2,
+    "subject": 0.8,
+    "subject_word": "round",
+    "n": 5
+  }
+}
