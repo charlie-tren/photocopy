@@ -1,0 +1,24 @@
+{
+  "n": 104,
+  "date": "2026-12-01",
+  "withheld": "anomaly",
+  "description": {
+    "subject": "A crocheted yarn doll with a hairless head, black bead eyes and stitched eyelashes, standing upright as a handmade toy.",
+    "covering": "A red crochet coat with a cream ruffled collar, three brown buttons, a cream-trimmed hem and cuffs, a cream flower-patch pouch on the lower front, a pinwheel-shaped appliqué on the chest, black trousers down to the ankle, and gold-coloured crochet boots with scalloped tops.",
+    "posture": "Standing upright on both feet with its limbs hanging loosely at its sides, facing the camera directly with its head held level.",
+    "setting": "The inside corner of a room where two cream-coloured walls meet a matching floor, with a skirting board running along the base of each wall.",
+    "light": "Soft, diffuse light from the front left, with a faint blurred shadow on the left wall and a warm peach-cream cast.",
+    "materials": "Knitted and crocheted yarn in red, cream, black, gold and ivory tones, black glass or bead eyes, wooden-look brown buttons, and painted plaster walls.",
+    "anomaly": ""
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn doll with a hairless head, black bead eyes and stitched eyelashes, standing upright as a handmade toy., wearing A red crochet coat with a cream ruffled collar, three brown buttons, a cream-trimmed hem and cuffs, a cream flower-patch pouch on the lower front, a pinwheel-shaped appliqué on the chest, black trousers down to the ankle, and gold-coloured crochet boots with scalloped tops., Standing upright on both feet with its limbs hanging loosely at its sides, facing the camera directly with its head held level.. The inside corner of a room where two cream-coloured walls meet a matching floor, with a skirting board running along the base of each wall. Light: Soft, diffuse light from the front left, with a faint blurred shadow on the left wall and a warm peach-cream cast. Materials: Knitted and crocheted yarn in red, cream, black, gold and ivory tones, black glass or bead eyes, wooden-look brown buttons, and painted plaster walls. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0104.jpg",
+  "dhash": "17926233099457726223",
+  "reading": {
+    "text": 0.3165,
+    "image": 24.6,
+    "subject": 0.8,
+    "subject_word": "standing",
+    "n": 5
+  }
+}
