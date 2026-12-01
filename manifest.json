@@ -1360,6 +1360,19 @@
       "image_distance": 24.6,
       "seed_text": 0.0588,
       "seed_image": 22
+    },
+    {
+      "frame": 105,
+      "date": "2026-12-02",
+      "image": "assets/img/f0105.jpg",
+      "alt": "A crocheted amigurumi figure with a pale grey-lavender knitted head, embroidered eyelashes and smile, and black bead eyes, standing upright as a handmade toy.",
+      "from": 104,
+      "caption": "A crocheted amigurumi figure with a pale grey-lavender knitted head, embroidered eyelashes and smile, and black bead eyes, standing upright as a handmade toy. A red crocheted long-sleeved tunic dress with ruffled white-edged collar and cuffs, a scalloped white hem, two brown buttons down the front, black leggings to the ankle, and yellow knitted clog-style shoes with white frilled tops. Standing upright and symmetrical with limbs hanging at its sides, facing straight toward the camera, set into the angle where two walls meet. Soft, diffuse, warm-toned light coming from the upper left, casting a gentle shadow of the figure onto the right-hand wall. Crocheted cotton thread in red, white, black, yellow and grey, glass or plastic bead eyes, brown buttons, and a wooden plank floor with painted skirting board.",
+      "anomaly": "A large white crocheted flower with layered petals sewn onto the front of the red skirt, set below a white horizontal band at the waist.",
+      "text": 0.3049,
+      "image_distance": 25.4,
+      "seed_text": 0.0584,
+      "seed_image": 21
     }
   ]
 }

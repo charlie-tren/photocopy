@@ -1,0 +1,24 @@
+{
+  "n": 105,
+  "date": "2026-12-02",
+  "withheld": "setting",
+  "description": {
+    "subject": "A crocheted amigurumi figure with a pale grey-lavender knitted head, embroidered eyelashes and smile, and black bead eyes, standing upright as a handmade toy.",
+    "covering": "A red crocheted long-sleeved tunic dress with ruffled white-edged collar and cuffs, a scalloped white hem, two brown buttons down the front, black leggings to the ankle, and yellow knitted clog-style shoes with white frilled tops.",
+    "posture": "Standing upright and symmetrical with limbs hanging at its sides, facing straight toward the camera, set into the angle where two walls meet.",
+    "setting": "",
+    "light": "Soft, diffuse, warm-toned light coming from the upper left, casting a gentle shadow of the figure onto the right-hand wall.",
+    "materials": "Crocheted cotton thread in red, white, black, yellow and grey, glass or plastic bead eyes, brown buttons, and a wooden plank floor with painted skirting board.",
+    "anomaly": "A large white crocheted flower with layered petals sewn onto the front of the red skirt, set below a white horizontal band at the waist."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted amigurumi figure with a pale grey-lavender knitted head, embroidered eyelashes and smile, and black bead eyes, standing upright as a handmade toy., wearing A red crocheted long-sleeved tunic dress with ruffled white-edged collar and cuffs, a scalloped white hem, two brown buttons down the front, black leggings to the ankle, and yellow knitted clog-style shoes with white frilled tops., Standing upright and symmetrical with limbs hanging at its sides, facing straight toward the camera, set into the angle where two walls meet.. Light: Soft, diffuse, warm-toned light coming from the upper left, casting a gentle shadow of the figure onto the right-hand wall. Materials: Crocheted cotton thread in red, white, black, yellow and grey, glass or plastic bead eyes, brown buttons, and a wooden plank floor with painted skirting board. A large white crocheted flower with layered petals sewn onto the front of the red skirt, set below a white horizontal band at the waist. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0105.jpg",
+  "dhash": "13586282607230717494",
+  "reading": {
+    "text": 0.3049,
+    "image": 25.4,
+    "subject": 0.8,
+    "subject_word": "black",
+    "n": 5
+  }
+}
