@@ -1373,6 +1373,19 @@
       "image_distance": 25.4,
       "seed_text": 0.0584,
       "seed_image": 21
+    },
+    {
+      "frame": 106,
+      "date": "2026-12-03",
+      "image": "assets/img/f0106.jpg",
+      "alt": "A hand-stitched yarn doll with a round grey spherical top, smiling embroidered mouth, pink cheeks and two large round button pupils with stitched lashes.",
+      "from": 105,
+      "caption": "A hand-stitched yarn doll with a round grey spherical top, smiling embroidered mouth, pink cheeks and two large round button pupils with stitched lashes. A red knitted-texture coat with long sleeves, a white lace ruffled collar, white lace trim at the cuffs and hem, three large brown buttons down the front, dark leggings to the ankle, and yellow ruffled booties. It is upright on both feet with arms hanging at its sides, facing the camera directly. An interior room where two cream walls meet above a wide wooden baseboard, with a polished reddish-brown plank floor and a band of warm sunlight falling on the right wall. Yarn in grey, red, white, yellow and dark colours, round resin or button discs for the pupils, brown buttons, and varnished wood flooring.",
+      "anomaly": "The yellow booties are each finished with a frilled ruffle around the ankle opening, and the doll's pupils are two large glossy round buttons with tiny stitched lashes above them.",
+      "text": 0.3295,
+      "image_distance": 25.4,
+      "seed_text": 0.0603,
+      "seed_image": 24
     }
   ]
 }

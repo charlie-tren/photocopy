@@ -1,0 +1,24 @@
+{
+  "n": 106,
+  "date": "2026-12-03",
+  "withheld": "light",
+  "description": {
+    "subject": "A hand-stitched yarn doll with a round grey spherical top, smiling embroidered mouth, pink cheeks and two large round button pupils with stitched lashes.",
+    "covering": "A red knitted-texture coat with long sleeves, a white lace ruffled collar, white lace trim at the cuffs and hem, three large brown buttons down the front, dark leggings to the ankle, and yellow ruffled booties.",
+    "posture": "It is upright on both feet with arms hanging at its sides, facing the camera directly.",
+    "setting": "An interior room where two cream walls meet above a wide wooden baseboard, with a polished reddish-brown plank floor and a band of warm sunlight falling on the right wall.",
+    "light": "",
+    "materials": "Yarn in grey, red, white, yellow and dark colours, round resin or button discs for the pupils, brown buttons, and varnished wood flooring.",
+    "anomaly": "The yellow booties are each finished with a frilled ruffle around the ankle opening, and the doll's pupils are two large glossy round buttons with tiny stitched lashes above them."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A hand-stitched yarn doll with a round grey spherical top, smiling embroidered mouth, pink cheeks and two large round button pupils with stitched lashes., wearing A red knitted-texture coat with long sleeves, a white lace ruffled collar, white lace trim at the cuffs and hem, three large brown buttons down the front, dark leggings to the ankle, and yellow ruffled booties., It is upright on both feet with arms hanging at its sides, facing the camera directly.. An interior room where two cream walls meet above a wide wooden baseboard, with a polished reddish-brown plank floor and a band of warm sunlight falling on the right wall. Materials: Yarn in grey, red, white, yellow and dark colours, round resin or button discs for the pupils, brown buttons, and varnished wood flooring. The yellow booties are each finished with a frilled ruffle around the ankle opening, and the doll's pupils are two large glossy round buttons with tiny stitched lashes above them. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0106.jpg",
+  "dhash": "17423808541252979023",
+  "reading": {
+    "text": 0.3295,
+    "image": 25.4,
+    "subject": 0.8,
+    "subject_word": "black",
+    "n": 5
+  }
+}
