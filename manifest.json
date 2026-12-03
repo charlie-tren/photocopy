@@ -1386,6 +1386,19 @@
       "image_distance": 25.4,
       "seed_text": 0.0603,
       "seed_image": 24
+    },
+    {
+      "frame": 107,
+      "date": "2026-12-04",
+      "image": "assets/img/f0107.jpg",
+      "alt": "A hand-stitched yarn doll with a round grey head, stuffed limbs and a stitched smile, standing on a floor.",
+      "from": 106,
+      "caption": "A hand-stitched yarn doll with a round grey head, stuffed limbs and a stitched smile, standing on a floor. A red knitted coat with a ruffled collar, three dark round fasteners down the front, white lace trim at the sleeve cuffs and hem, dark navy leggings, and yellow ruffle-topped booties. It stands on both feet with its arms hanging at its sides, facing forward toward the viewer. A hallway or living space with pale plaster surfaces, a white skirting board and a polished reddish-brown plank floor. Soft golden sunlight enters from the right and casts an amber patch on the far wall, with gentle shadows and an orange tint across the floor.",
+      "anomaly": "The yellow booties are round pouches with gathered, frilled yellow cuffs at the ankle, and the doll has pink blush circles on its cheeks and tiny stitched lashes above its glossy bead pupils.",
+      "text": 0.3489,
+      "image_distance": 26.4,
+      "seed_text": 0.1198,
+      "seed_image": 23
     }
   ]
 }
