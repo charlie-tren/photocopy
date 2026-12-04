@@ -1,0 +1,24 @@
+{
+  "n": 108,
+  "date": "2026-12-05",
+  "withheld": "posture",
+  "description": {
+    "subject": "A crocheted amigurumi doll made of gray yarn, with a round head, embroidered smile and eyebrows, pink cheeks, and glossy dark eyes, posed upright on a floor with its feet apart.",
+    "covering": "A red knitted cardigan with a ruffled collar, ribbed cuffs and three dark round fasteners, a lace trim hanging at its hem, dark navy yarn leggings, and mustard-yellow ruffled cuffs at the tops of the feet.",
+    "posture": "",
+    "setting": "A narrow hallway with a polished reddish wood floor, paneled side surfaces with molded trim, and a bright window at the far end.",
+    "light": "Hard, low, golden-orange light coming from the window at the far end, shining toward the camera and casting short shadows under the feet.",
+    "materials": "Crocheted gray, red, navy and yellow yarn, glossy plastic fasteners and eyes, white lace trim, and varnished wood.",
+    "anomaly": "Each foot is a plain gray yarn ball with a gathered, frilled mustard-yellow ruffle around the top, like a pair of ruffled cuffs."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted amigurumi doll made of gray yarn, with a round head, embroidered smile and eyebrows, pink cheeks, and glossy dark eyes, posed upright on a floor with its feet apart., wearing A red knitted cardigan with a ruffled collar, ribbed cuffs and three dark round fasteners, a lace trim hanging at its hem, dark navy yarn leggings, and mustard-yellow ruffled cuffs at the tops of the feet.. A narrow hallway with a polished reddish wood floor, paneled side surfaces with molded trim, and a bright window at the far end. Light: Hard, low, golden-orange light coming from the window at the far end, shining toward the camera and casting short shadows under the feet. Materials: Crocheted gray, red, navy and yellow yarn, glossy plastic fasteners and eyes, white lace trim, and varnished wood. Each foot is a plain gray yarn ball with a gathered, frilled mustard-yellow ruffle around the top, like a pair of ruffled cuffs. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0108.jpg",
+  "dhash": "12731901326558294194",
+  "reading": {
+    "text": 0.3863,
+    "image": 26.6,
+    "subject": 0.8,
+    "subject_word": "doll",
+    "n": 5
+  }
+}
