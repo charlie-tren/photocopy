@@ -1,0 +1,24 @@
+{
+  "n": 109,
+  "date": "2026-12-06",
+  "withheld": "anomaly",
+  "description": {
+    "subject": "A small amigurumi figure worked in grey, red, navy and mustard yarn, with a round head, stitched closed eyes with lashes, a curved smile and pink spiral cheeks.",
+    "covering": "It wears a short-sleeved red yarn top with a frilled collar, a frilled hem and three dark round fasteners down the front, over navy yarn trousers, and mustard frills gathered around grey yarn slippers.",
+    "posture": "It sits upright with its legs splayed forward and apart and its arms hanging at its sides, facing straight toward the viewer.",
+    "setting": "A narrow corridor with panelled wooden walls and a polished red-stained plank surface running toward an open, glowing doorway at the far end.",
+    "light": "Soft, warm, golden-orange light comes from the doorway behind the figure, spilling down the corridor and leaving glossy reflections on the planks.",
+    "materials": "Grey, red, navy and mustard yarn, dark plastic fasteners, varnished wood panelling, and glossy stained wooden planks.",
+    "anomaly": ""
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A small amigurumi figure worked in grey, red, navy and mustard yarn, with a round head, stitched closed eyes with lashes, a curved smile and pink spiral cheeks., wearing It wears a short-sleeved red yarn top with a frilled collar, a frilled hem and three dark round fasteners down the front, over navy yarn trousers, and mustard frills gathered around grey yarn slippers., It sits upright with its legs splayed forward and apart and its arms hanging at its sides, facing straight toward the viewer.. A narrow corridor with panelled wooden walls and a polished red-stained plank surface running toward an open, glowing doorway at the far end. Light: Soft, warm, golden-orange light comes from the doorway behind the figure, spilling down the corridor and leaving glossy reflections on the planks. Materials: Grey, red, navy and mustard yarn, dark plastic fasteners, varnished wood panelling, and glossy stained wooden planks. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0109.jpg",
+  "dhash": "16198547139726176468",
+  "reading": {
+    "text": 0.3818,
+    "image": 22.6,
+    "subject": 0.8,
+    "subject_word": "grey",
+    "n": 5
+  }
+}

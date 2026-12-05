@@ -1412,6 +1412,19 @@
       "image_distance": 26.6,
       "seed_text": 0.0422,
       "seed_image": 24
+    },
+    {
+      "frame": 109,
+      "date": "2026-12-06",
+      "image": "assets/img/f0109.jpg",
+      "alt": "A small amigurumi figure worked in grey, red, navy and mustard yarn, with a round head, stitched closed eyes with lashes, a curved smile and pink spiral cheeks.",
+      "from": 108,
+      "caption": "A small amigurumi figure worked in grey, red, navy and mustard yarn, with a round head, stitched closed eyes with lashes, a curved smile and pink spiral cheeks. It wears a short-sleeved red yarn top with a frilled collar, a frilled hem and three dark round fasteners down the front, over navy yarn trousers, and mustard frills gathered around grey yarn slippers. It sits upright with its legs splayed forward and apart and its arms hanging at its sides, facing straight toward the viewer. A narrow corridor with panelled wooden walls and a polished red-stained plank surface running toward an open, glowing doorway at the far end. Soft, warm, golden-orange light comes from the doorway behind the figure, spilling down the corridor and leaving glossy reflections on the planks. Grey, red, navy and mustard yarn, dark plastic fasteners, varnished wood panelling, and glossy stained wooden planks.",
+      "anomaly": "",
+      "text": 0.3818,
+      "image_distance": 22.6,
+      "seed_text": 0.0826,
+      "seed_image": 20
     }
   ]
 }
