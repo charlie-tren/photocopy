@@ -1425,6 +1425,19 @@
       "image_distance": 22.6,
       "seed_text": 0.0826,
       "seed_image": 20
+    },
+    {
+      "frame": 110,
+      "date": "2026-12-07",
+      "image": "assets/img/f0110.jpg",
+      "alt": "A crocheted amigurumi doll of a small round-skulled figure with closed eyes, stitched in grey cotton thread.",
+      "from": 109,
+      "caption": "A crocheted amigurumi doll of a small round-skulled figure with closed eyes, stitched in grey cotton thread. It wears a short-sleeved red crocheted top with four black buttons and a gold scalloped hem, dark navy crocheted shorts, and grey crocheted feet with gold trim at the ties. It stands with its arms hanging loosely at its sides and its feet set slightly apart, looking straight toward the viewer down a narrow passage. A bright, warm orange-white light comes from an opening at the far end of the passage, behind the doll, soft along the walls and leaving the front of the doll in dimmer light. Crocheted cotton thread in grey, red, gold and navy, glossy black plastic buttons, vertical planks of varnished wood, and red-painted boards.",
+      "anomaly": "Each cheek is a pink spiral disc stitched on like a swirled lollipop, and the closed eyes have embroidered lashes above a small curved smile.",
+      "text": 0.3994,
+      "image_distance": 21.8,
+      "seed_text": 0.0821,
+      "seed_image": 34
     }
   ]
 }
