@@ -1,0 +1,24 @@
+{
+  "n": 111,
+  "date": "2026-12-08",
+  "withheld": "light",
+  "description": {
+    "subject": "A hand-crocheted yarn figure with a slate-blue spherical head, a short neck and stubby limbs, standing as a small toy.",
+    "covering": "A red crocheted short-sleeved top with two pairs of black buttons down the front and a scalloped yellow hem, navy crocheted shorts edged in yellow, and slate-blue crocheted feet tied with navy laces.",
+    "posture": "Standing upright and facing the viewer, with both limbs angled slightly outward and the feet apart, and the eyes stitched shut.",
+    "setting": "A narrow corridor of tall red wooden panels on a plank floor, with a bright orange-yellow glow at the far end.",
+    "light": "",
+    "materials": "Slate-blue, red, navy and yellow yarn, black plastic buttons, thin navy cord for the laces, and red-painted wood.",
+    "anomaly": "Two rose-colored discs of yarn coiled in a spiral sit on the face where the cheeks would be, beside embroidered closed eyes with black lashes."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A hand-crocheted yarn figure with a slate-blue spherical head, a short neck and stubby limbs, standing as a small toy., wearing A red crocheted short-sleeved top with two pairs of black buttons down the front and a scalloped yellow hem, navy crocheted shorts edged in yellow, and slate-blue crocheted feet tied with navy laces., Standing upright and facing the viewer, with both limbs angled slightly outward and the feet apart, and the eyes stitched shut.. A narrow corridor of tall red wooden panels on a plank floor, with a bright orange-yellow glow at the far end. Materials: Slate-blue, red, navy and yellow yarn, black plastic buttons, thin navy cord for the laces, and red-painted wood. Two rose-colored discs of yarn coiled in a spiral sit on the face where the cheeks would be, beside embroidered closed eyes with black lashes. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0111.jpg",
+  "dhash": "17350373653645422832",
+  "reading": {
+    "text": 0.3682,
+    "image": 19.6,
+    "subject": 0.8,
+    "subject_word": "head",
+    "n": 5
+  }
+}

@@ -1438,6 +1438,19 @@
       "image_distance": 21.8,
       "seed_text": 0.0821,
       "seed_image": 34
+    },
+    {
+      "frame": 111,
+      "date": "2026-12-08",
+      "image": "assets/img/f0111.jpg",
+      "alt": "A hand-crocheted yarn figure with a slate-blue spherical head, a short neck and stubby limbs, standing as a small toy.",
+      "from": 110,
+      "caption": "A hand-crocheted yarn figure with a slate-blue spherical head, a short neck and stubby limbs, standing as a small toy. A red crocheted short-sleeved top with two pairs of black buttons down the front and a scalloped yellow hem, navy crocheted shorts edged in yellow, and slate-blue crocheted feet tied with navy laces. Standing upright and facing the viewer, with both limbs angled slightly outward and the feet apart, and the eyes stitched shut. A narrow corridor of tall red wooden panels on a plank floor, with a bright orange-yellow glow at the far end. Slate-blue, red, navy and yellow yarn, black plastic buttons, thin navy cord for the laces, and red-painted wood.",
+      "anomaly": "Two rose-colored discs of yarn coiled in a spiral sit on the face where the cheeks would be, beside embroidered closed eyes with black lashes.",
+      "text": 0.3682,
+      "image_distance": 19.6,
+      "seed_text": 0.0439,
+      "seed_image": 28
     }
   ]
 }
