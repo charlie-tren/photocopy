@@ -1451,6 +1451,19 @@
       "image_distance": 19.6,
       "seed_text": 0.0439,
       "seed_image": 28
+    },
+    {
+      "frame": 112,
+      "date": "2026-12-09",
+      "image": "assets/img/f0112.jpg",
+      "alt": "A crocheted amigurumi doll worked in blue cotton thread with a spherical head, a small smiling mouth and one closed eye.",
+      "from": 111,
+      "caption": "A crocheted amigurumi doll worked in blue cotton thread with a spherical head, a small smiling mouth and one closed eye. It wears a short-sleeved red crocheted top with four black buttons and a yellow scalloped hem, short deep-blue crocheted trousers, and blue crocheted boots with yellow scalloped cuffs and laced ties. It stands upright with its arms hanging at its sides and its form turned to face the camera directly. A narrow corridor with red vertical panels along both walls and a red floor with a thin metal strip down the middle. A bright warm white glow comes from the far end of the corridor behind the figure, with soft diffuse red reflections on the floor and walls.",
+      "anomaly": "A small red crocheted spiral disc is attached to the left side of the head where an ear would sit, while a small pale pink crocheted patch sits at the corner of the other eye like a tear.",
+      "text": 0.3739,
+      "image_distance": 19.0,
+      "seed_text": 0.0832,
+      "seed_image": 25
     }
   ]
 }

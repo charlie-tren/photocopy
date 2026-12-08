@@ -1,0 +1,24 @@
+{
+  "n": 112,
+  "date": "2026-12-09",
+  "withheld": "materials",
+  "description": {
+    "subject": "A crocheted amigurumi doll worked in blue cotton thread with a spherical head, a small smiling mouth and one closed eye.",
+    "covering": "It wears a short-sleeved red crocheted top with four black buttons and a yellow scalloped hem, short deep-blue crocheted trousers, and blue crocheted boots with yellow scalloped cuffs and laced ties.",
+    "posture": "It stands upright with its arms hanging at its sides and its form turned to face the camera directly.",
+    "setting": "A narrow corridor with red vertical panels along both walls and a red floor with a thin metal strip down the middle.",
+    "light": "A bright warm white glow comes from the far end of the corridor behind the figure, with soft diffuse red reflections on the floor and walls.",
+    "materials": "",
+    "anomaly": "A small red crocheted spiral disc is attached to the left side of the head where an ear would sit, while a small pale pink crocheted patch sits at the corner of the other eye like a tear."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted amigurumi doll worked in blue cotton thread with a spherical head, a small smiling mouth and one closed eye., wearing It wears a short-sleeved red crocheted top with four black buttons and a yellow scalloped hem, short deep-blue crocheted trousers, and blue crocheted boots with yellow scalloped cuffs and laced ties., It stands upright with its arms hanging at its sides and its form turned to face the camera directly.. A narrow corridor with red vertical panels along both walls and a red floor with a thin metal strip down the middle. Light: A bright warm white glow comes from the far end of the corridor behind the figure, with soft diffuse red reflections on the floor and walls. A small red crocheted spiral disc is attached to the left side of the head where an ear would sit, while a small pale pink crocheted patch sits at the corner of the other eye like a tear. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0112.jpg",
+  "dhash": "17359349943674465484",
+  "reading": {
+    "text": 0.3739,
+    "image": 19.0,
+    "subject": 0.8,
+    "subject_word": "amigurumi",
+    "n": 5
+  }
+}
