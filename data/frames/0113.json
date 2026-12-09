@@ -1,0 +1,24 @@
+{
+  "n": 113,
+  "date": "2026-12-10",
+  "withheld": "posture",
+  "description": {
+    "subject": "A stuffed doll worked in stitched blue and red yarn, standing upright on two legs with its arms held out slightly from its sides.",
+    "covering": "A red knitted buttoned top with puffed sleeves and a scalloped yellow hem, over blue yarn trousers and boots, with yellow trim at the knees and a yellow bow on one boot.",
+    "posture": "",
+    "setting": "A long corridor with ribbed red walls on both sides and a glossy red floor with dark seams, ending in a pale opening at the far end.",
+    "light": "Soft, diffuse light coming from the far end of the corridor, behind the doll, with a saturated red cast across the walls and floor.",
+    "materials": "Blue and red yarn, three dark round buttons, yellow edging thread, and glossy red painted metal panels.",
+    "anomaly": "A red yarn rosette sewn onto the left side of the doll's round blue skull, level with its stitched eyebrow and smiling mouth."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A stuffed doll worked in stitched blue and red yarn, standing upright on two legs with its arms held out slightly from its sides., wearing A red knitted buttoned top with puffed sleeves and a scalloped yellow hem, over blue yarn trousers and boots, with yellow trim at the knees and a yellow bow on one boot.. A long corridor with ribbed red walls on both sides and a glossy red floor with dark seams, ending in a pale opening at the far end. Light: Soft, diffuse light coming from the far end of the corridor, behind the doll, with a saturated red cast across the walls and floor. Materials: Blue and red yarn, three dark round buttons, yellow edging thread, and glossy red painted metal panels. A red yarn rosette sewn onto the left side of the doll's round blue skull, level with its stitched eyebrow and smiling mouth. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0113.jpg",
+  "dhash": "17361597345448121556",
+  "reading": {
+    "text": 0.3593,
+    "image": 18.2,
+    "subject": 0.8,
+    "subject_word": "small",
+    "n": 5
+  }
+}

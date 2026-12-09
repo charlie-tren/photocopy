@@ -1464,6 +1464,19 @@
       "image_distance": 19.0,
       "seed_text": 0.0832,
       "seed_image": 25
+    },
+    {
+      "frame": 113,
+      "date": "2026-12-10",
+      "image": "assets/img/f0113.jpg",
+      "alt": "A stuffed doll worked in stitched blue and red yarn, standing upright on two legs with its arms held out slightly from its sides.",
+      "from": 112,
+      "caption": "A stuffed doll worked in stitched blue and red yarn, standing upright on two legs with its arms held out slightly from its sides. A red knitted buttoned top with puffed sleeves and a scalloped yellow hem, over blue yarn trousers and boots, with yellow trim at the knees and a yellow bow on one boot. A long corridor with ribbed red walls on both sides and a glossy red floor with dark seams, ending in a pale opening at the far end. Soft, diffuse light coming from the far end of the corridor, behind the doll, with a saturated red cast across the walls and floor. Blue and red yarn, three dark round buttons, yellow edging thread, and glossy red painted metal panels.",
+      "anomaly": "A red yarn rosette sewn onto the left side of the doll's round blue skull, level with its stitched eyebrow and smiling mouth.",
+      "text": 0.3593,
+      "image_distance": 18.2,
+      "seed_text": 0.1143,
+      "seed_image": 23
     }
   ]
 }
