@@ -1,0 +1,24 @@
+{
+  "n": 114,
+  "date": "2026-12-11",
+  "withheld": "anomaly",
+  "description": {
+    "subject": "A stuffed toy made of blue, red and yellow knitted yarn, shaped as a small humanoid figure with a round head, a smiling stitched face and a red yarn rose at the side of its head.",
+    "covering": "A red yarn jacket with puffed short sleeves, a scalloped yellow-trimmed hem and three grey round fasteners down the front, over blue yarn limbs that reach the wrists and ankles with yellow braided cuffs.",
+    "posture": "It stands on both feet with its limbs held slightly out from its sides, facing the camera directly.",
+    "setting": "A long hallway with walls of red vertical panels, a glossy red floor with metal rails along both edges, and a pale doorway at the far end.",
+    "light": "Soft, even light from overhead and along the floor rails, with a red cast on every surface and gentle reflections beneath the figure.",
+    "materials": "Knitted wool yarn, plastic glossy eyes, grey plastic fasteners, glossy red floor panels, and brushed metal rails.",
+    "anomaly": ""
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A stuffed toy made of blue, red and yellow knitted yarn, shaped as a small humanoid figure with a round head, a smiling stitched face and a red yarn rose at the side of its head., wearing A red yarn jacket with puffed short sleeves, a scalloped yellow-trimmed hem and three grey round fasteners down the front, over blue yarn limbs that reach the wrists and ankles with yellow braided cuffs., It stands on both feet with its limbs held slightly out from its sides, facing the camera directly.. A long hallway with walls of red vertical panels, a glossy red floor with metal rails along both edges, and a pale doorway at the far end. Light: Soft, even light from overhead and along the floor rails, with a red cast on every surface and gentle reflections beneath the figure. Materials: Knitted wool yarn, plastic glossy eyes, grey plastic fasteners, glossy red floor panels, and brushed metal rails. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0114.jpg",
+  "dhash": "15337229312806767956",
+  "reading": {
+    "text": 0.3442,
+    "image": 20.2,
+    "subject": 0.8,
+    "subject_word": "blue",
+    "n": 5
+  }
+}

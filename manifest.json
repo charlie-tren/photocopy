@@ -1477,6 +1477,19 @@
       "image_distance": 18.2,
       "seed_text": 0.1143,
       "seed_image": 23
+    },
+    {
+      "frame": 114,
+      "date": "2026-12-11",
+      "image": "assets/img/f0114.jpg",
+      "alt": "A stuffed toy made of blue, red and yellow knitted yarn, shaped as a small humanoid figure with a round head, a smiling stitched face and a red yarn rose at the side of its head.",
+      "from": 113,
+      "caption": "A stuffed toy made of blue, red and yellow knitted yarn, shaped as a small humanoid figure with a round head, a smiling stitched face and a red yarn rose at the side of its head. A red yarn jacket with puffed short sleeves, a scalloped yellow-trimmed hem and three grey round fasteners down the front, over blue yarn limbs that reach the wrists and ankles with yellow braided cuffs. It stands on both feet with its limbs held slightly out from its sides, facing the camera directly. A long hallway with walls of red vertical panels, a glossy red floor with metal rails along both edges, and a pale doorway at the far end. Soft, even light from overhead and along the floor rails, with a red cast on every surface and gentle reflections beneath the figure. Knitted wool yarn, plastic glossy eyes, grey plastic fasteners, glossy red floor panels, and brushed metal rails.",
+      "anomaly": "",
+      "text": 0.3442,
+      "image_distance": 20.2,
+      "seed_text": 0.0214,
+      "seed_image": 19
     }
   ]
 }
