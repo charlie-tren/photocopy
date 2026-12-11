@@ -1,0 +1,24 @@
+{
+  "n": 115,
+  "date": "2026-12-12",
+  "withheld": "setting",
+  "description": {
+    "subject": "A crocheted yarn doll with a cream round head and a rounded, plush form, standing alone on a glossy floor.",
+    "covering": "It wears a red knitted tunic with three grey fasteners down the front, a yellow braided collar and yellow wavy trim at the hem and sleeve ends, plus cobalt trousers, cobalt mitten-like hands, a cobalt hood-shaped cap and yellow rounded boots.",
+    "posture": "It stands upright with its feet apart and its limbs hanging straight down, facing the camera directly.",
+    "setting": "",
+    "light": "Overhead fluorescent light from ceiling panels, even and fairly hard, white in colour, with glossy reflections of red on the floor.",
+    "materials": "Crocheted wool yarn, plastic black eyes, grey plastic fasteners, lacquered red panelling and brushed metal rails.",
+    "anomaly": "A coiled red yarn rose is attached over the left side of the cobalt cap, with a loose tail of yarn trailing down beside the face."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn doll with a cream round head and a rounded, plush form, standing alone on a glossy floor., wearing It wears a red knitted tunic with three grey fasteners down the front, a yellow braided collar and yellow wavy trim at the hem and sleeve ends, plus cobalt trousers, cobalt mitten-like hands, a cobalt hood-shaped cap and yellow rounded boots., It stands upright with its feet apart and its limbs hanging straight down, facing the camera directly.. Light: Overhead fluorescent light from ceiling panels, even and fairly hard, white in colour, with glossy reflections of red on the floor. Materials: Crocheted wool yarn, plastic black eyes, grey plastic fasteners, lacquered red panelling and brushed metal rails. A coiled red yarn rose is attached over the left side of the cobalt cap, with a loose tail of yarn trailing down beside the face. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0115.jpg",
+  "dhash": "7663490821287345262",
+  "reading": {
+    "text": 0.3296,
+    "image": 21.6,
+    "subject": 0.8,
+    "subject_word": "blue",
+    "n": 5
+  }
+}

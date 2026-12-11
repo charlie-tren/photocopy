@@ -1490,6 +1490,19 @@
       "image_distance": 20.2,
       "seed_text": 0.0214,
       "seed_image": 19
+    },
+    {
+      "frame": 115,
+      "date": "2026-12-12",
+      "image": "assets/img/f0115.jpg",
+      "alt": "A crocheted yarn doll with a cream round head and a rounded, plush form, standing alone on a glossy floor.",
+      "from": 114,
+      "caption": "A crocheted yarn doll with a cream round head and a rounded, plush form, standing alone on a glossy floor. It wears a red knitted tunic with three grey fasteners down the front, a yellow braided collar and yellow wavy trim at the hem and sleeve ends, plus cobalt trousers, cobalt mitten-like hands, a cobalt hood-shaped cap and yellow rounded boots. It stands upright with its feet apart and its limbs hanging straight down, facing the camera directly. Overhead fluorescent light from ceiling panels, even and fairly hard, white in colour, with glossy reflections of red on the floor. Crocheted wool yarn, plastic black eyes, grey plastic fasteners, lacquered red panelling and brushed metal rails.",
+      "anomaly": "A coiled red yarn rose is attached over the left side of the cobalt cap, with a loose tail of yarn trailing down beside the face.",
+      "text": 0.3296,
+      "image_distance": 21.6,
+      "seed_text": 0.041,
+      "seed_image": 30
     }
   ]
 }
