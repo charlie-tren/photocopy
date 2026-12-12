@@ -1503,6 +1503,19 @@
       "image_distance": 21.6,
       "seed_text": 0.041,
       "seed_image": 30
+    },
+    {
+      "frame": 116,
+      "date": "2026-12-13",
+      "image": "assets/img/f0116.jpg",
+      "alt": "A small stuffed amigurumi figure worked in stitched yarn, standing upright as a toy-like humanoid with a round cream head.",
+      "from": 115,
+      "caption": "A small stuffed amigurumi figure worked in stitched yarn, standing upright as a toy-like humanoid with a round cream head. A red knitted-textured jacket with long sleeves, fastened by three round gray discs down the front and edged in gold-colored scalloped trim, over navy trousers reaching the ankles, with navy mittens at the wrists and a navy hood framing the head. It stands upright on its own with arms hanging slightly out from the sides, facing straight toward the camera. An empty room with red walls and a lacquered red surface underneath, lined with railings on brackets along both sides and lit by a pale ceiling skylight. Spun yarn in red, navy, cream and gold; small round dark beads or plastic discs; polished red lacquer; metal railings.",
+      "anomaly": "A large flat red spiral of yarn like a rolled rosette is attached to the side of the head, with a long loose tail of red yarn ending in a knotted tassel hanging down beside the cheek.",
+      "text": 0.3442,
+      "image_distance": 23.2,
+      "seed_text": 0.0992,
+      "seed_image": 33
     }
   ]
 }

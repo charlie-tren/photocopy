@@ -1,0 +1,24 @@
+{
+  "n": 116,
+  "date": "2026-12-13",
+  "withheld": "light",
+  "description": {
+    "subject": "A small stuffed amigurumi figure worked in stitched yarn, standing upright as a toy-like humanoid with a round cream head.",
+    "covering": "A red knitted-textured jacket with long sleeves, fastened by three round gray discs down the front and edged in gold-colored scalloped trim, over navy trousers reaching the ankles, with navy mittens at the wrists and a navy hood framing the head.",
+    "posture": "It stands upright on its own with arms hanging slightly out from the sides, facing straight toward the camera.",
+    "setting": "An empty room with red walls and a lacquered red surface underneath, lined with railings on brackets along both sides and lit by a pale ceiling skylight.",
+    "light": "",
+    "materials": "Spun yarn in red, navy, cream and gold; small round dark beads or plastic discs; polished red lacquer; metal railings.",
+    "anomaly": "A large flat red spiral of yarn like a rolled rosette is attached to the side of the head, with a long loose tail of red yarn ending in a knotted tassel hanging down beside the cheek."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A small stuffed amigurumi figure worked in stitched yarn, standing upright as a toy-like humanoid with a round cream head., wearing A red knitted-textured jacket with long sleeves, fastened by three round gray discs down the front and edged in gold-colored scalloped trim, over navy trousers reaching the ankles, with navy mittens at the wrists and a navy hood framing the head., It stands upright on its own with arms hanging slightly out from the sides, facing straight toward the camera.. An empty room with red walls and a lacquered red surface underneath, lined with railings on brackets along both sides and lit by a pale ceiling skylight. Materials: Spun yarn in red, navy, cream and gold; small round dark beads or plastic discs; polished red lacquer; metal railings. A large flat red spiral of yarn like a rolled rosette is attached to the side of the head, with a long loose tail of red yarn ending in a knotted tassel hanging down beside the cheek. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0116.jpg",
+  "dhash": "17901845024120549608",
+  "reading": {
+    "text": 0.3442,
+    "image": 23.2,
+    "subject": 0.8,
+    "subject_word": "head",
+    "n": 5
+  }
+}
