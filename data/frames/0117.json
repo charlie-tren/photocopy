@@ -1,0 +1,24 @@
+{
+  "n": 117,
+  "date": "2026-12-14",
+  "withheld": "materials",
+  "description": {
+    "subject": "A crocheted amigurumi doll with a cream-coloured rounded top, a single black bead eye and a stitched smile, standing as a handmade toy.",
+    "covering": "A red crocheted jacket with three grey round buttons, navy sleeves and trousers, a navy ruffled collar, gold-orange ruffled trim at the jacket hem, cuffs and ankles, and cream crocheted feet.",
+    "posture": "It stands straight with arms hanging at its sides and feet together, turned toward the viewer.",
+    "setting": "A narrow, glossy red corridor with red walls and a ceiling, a row of slim grey posts with rails running along each side, and a recessed ceiling light.",
+    "light": "Hard, white, even light from the rectangular fluorescent fixture directly overhead, producing sharp reflections on the red surface.",
+    "materials": "",
+    "anomaly": "A large red crocheted spiral rosette covers the doll's left eye, with a loose strand of red thread trailing from it down to the ground behind the doll."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted amigurumi doll with a cream-coloured rounded top, a single black bead eye and a stitched smile, standing as a handmade toy., wearing A red crocheted jacket with three grey round buttons, navy sleeves and trousers, a navy ruffled collar, gold-orange ruffled trim at the jacket hem, cuffs and ankles, and cream crocheted feet., It stands straight with arms hanging at its sides and feet together, turned toward the viewer.. A narrow, glossy red corridor with red walls and a ceiling, a row of slim grey posts with rails running along each side, and a recessed ceiling light. Light: Hard, white, even light from the rectangular fluorescent fixture directly overhead, producing sharp reflections on the red surface. A large red crocheted spiral rosette covers the doll's left eye, with a loose strand of red thread trailing from it down to the ground behind the doll. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0117.jpg",
+  "dhash": "3716271154095778032",
+  "reading": {
+    "text": 0.3403,
+    "image": 24.4,
+    "subject": 0.8,
+    "subject_word": "standing",
+    "n": 5
+  }
+}

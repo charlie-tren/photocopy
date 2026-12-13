@@ -1516,6 +1516,19 @@
       "image_distance": 23.2,
       "seed_text": 0.0992,
       "seed_image": 33
+    },
+    {
+      "frame": 117,
+      "date": "2026-12-14",
+      "image": "assets/img/f0117.jpg",
+      "alt": "A crocheted amigurumi doll with a cream-coloured rounded top, a single black bead eye and a stitched smile, standing as a handmade toy.",
+      "from": 116,
+      "caption": "A crocheted amigurumi doll with a cream-coloured rounded top, a single black bead eye and a stitched smile, standing as a handmade toy. A red crocheted jacket with three grey round buttons, navy sleeves and trousers, a navy ruffled collar, gold-orange ruffled trim at the jacket hem, cuffs and ankles, and cream crocheted feet. It stands straight with arms hanging at its sides and feet together, turned toward the viewer. A narrow, glossy red corridor with red walls and a ceiling, a row of slim grey posts with rails running along each side, and a recessed ceiling light. Hard, white, even light from the rectangular fluorescent fixture directly overhead, producing sharp reflections on the red surface.",
+      "anomaly": "A large red crocheted spiral rosette covers the doll's left eye, with a loose strand of red thread trailing from it down to the ground behind the doll.",
+      "text": 0.3403,
+      "image_distance": 24.4,
+      "seed_text": 0.0826,
+      "seed_image": 34
     }
   ]
 }
