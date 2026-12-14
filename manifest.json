@@ -1529,6 +1529,19 @@
       "image_distance": 24.4,
       "seed_text": 0.0826,
       "seed_image": 34
+    },
+    {
+      "frame": 118,
+      "date": "2026-12-15",
+      "image": "assets/img/f0118.jpg",
+      "alt": "A crocheted yarn figure with a cream-coloured head, a single black button eye and a stitched smile, standing upright with its feet together.",
+      "from": 117,
+      "caption": "A crocheted yarn figure with a cream-coloured head, a single black button eye and a stitched smile, standing upright with its feet together. A red knitted jacket with navy collar, cuffs and trim and three grey buttons down the front, an orange ruffled skirt-like hem, and navy trousers with an orange ruffle at the shins, so it is fully covered to the wrists and ankles. A narrow red corridor with grey railings running down each side, a ceiling panel of lights, and a reflective red surface underfoot. Hard, white, overhead light from ceiling panels, casting bright reflections on the red surfaces and tinting everything red. Cream, red, navy and orange yarn, plastic buttons, painted red panelling, and grey rails.",
+      "anomaly": "A long loose strand of red yarn trails from the large crocheted red rosette covering one side of the head down to the corridor surface.",
+      "text": 0.3661,
+      "image_distance": 29.0,
+      "seed_text": 0.0213,
+      "seed_image": 34
     }
   ]
 }

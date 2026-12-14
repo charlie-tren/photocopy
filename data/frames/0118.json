@@ -1,0 +1,24 @@
+{
+  "n": 118,
+  "date": "2026-12-15",
+  "withheld": "posture",
+  "description": {
+    "subject": "A crocheted yarn figure with a cream-coloured head, a single black button eye and a stitched smile, standing upright with its feet together.",
+    "covering": "A red knitted jacket with navy collar, cuffs and trim and three grey buttons down the front, an orange ruffled skirt-like hem, and navy trousers with an orange ruffle at the shins, so it is fully covered to the wrists and ankles.",
+    "posture": "",
+    "setting": "A narrow red corridor with grey railings running down each side, a ceiling panel of lights, and a reflective red surface underfoot.",
+    "light": "Hard, white, overhead light from ceiling panels, casting bright reflections on the red surfaces and tinting everything red.",
+    "materials": "Cream, red, navy and orange yarn, plastic buttons, painted red panelling, and grey rails.",
+    "anomaly": "A long loose strand of red yarn trails from the large crocheted red rosette covering one side of the head down to the corridor surface."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn figure with a cream-coloured head, a single black button eye and a stitched smile, standing upright with its feet together., wearing A red knitted jacket with navy collar, cuffs and trim and three grey buttons down the front, an orange ruffled skirt-like hem, and navy trousers with an orange ruffle at the shins, so it is fully covered to the wrists and ankles.. A narrow red corridor with grey railings running down each side, a ceiling panel of lights, and a reflective red surface underfoot. Light: Hard, white, overhead light from ceiling panels, casting bright reflections on the red surfaces and tinting everything red. Materials: Cream, red, navy and orange yarn, plastic buttons, painted red panelling, and grey rails. A long loose strand of red yarn trails from the large crocheted red rosette covering one side of the head down to the corridor surface. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0118.jpg",
+  "dhash": "7684518005122343785",
+  "reading": {
+    "text": 0.3661,
+    "image": 29.0,
+    "subject": 0.8,
+    "subject_word": "cream",
+    "n": 5
+  }
+}
