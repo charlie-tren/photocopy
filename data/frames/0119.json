@@ -1,0 +1,24 @@
+{
+  "n": 119,
+  "date": "2026-12-16",
+  "withheld": "anomaly",
+  "description": {
+    "subject": "A crocheted doll made of cotton thread, with a white face, a smiling mouth sewn in black, and two black bead eyes.",
+    "covering": "It wears a red crocheted coat with long sleeves, navy cuffs and collar, and three large pale buttons, over an orange ruffled skirt and navy crocheted boots that reach the lower legs.",
+    "posture": "It is upright and centered, with its arms hanging at its sides, facing the camera directly.",
+    "setting": "A narrow corridor with red walls and a red reflective floor, with pale metal railings running along both sides and recessed rectangular panels overhead.",
+    "light": "Even, hard white illumination from the overhead panels, with red reflections across the walls and floor.",
+    "materials": "Crocheted cotton thread, plastic buttons, painted red panels, and metal railings.",
+    "anomaly": ""
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted doll made of cotton thread, with a white face, a smiling mouth sewn in black, and two black bead eyes., wearing It wears a red crocheted coat with long sleeves, navy cuffs and collar, and three large pale buttons, over an orange ruffled skirt and navy crocheted boots that reach the lower legs., It is upright and centered, with its arms hanging at its sides, facing the camera directly.. A narrow corridor with red walls and a red reflective floor, with pale metal railings running along both sides and recessed rectangular panels overhead. Light: Even, hard white illumination from the overhead panels, with red reflections across the walls and floor. Materials: Crocheted cotton thread, plastic buttons, painted red panels, and metal railings. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0119.jpg",
+  "dhash": "10866315967245110468",
+  "reading": {
+    "text": 0.37,
+    "image": 27.6,
+    "subject": 0.8,
+    "subject_word": "cream",
+    "n": 5
+  }
+}

@@ -1542,6 +1542,19 @@
       "image_distance": 29.0,
       "seed_text": 0.0213,
       "seed_image": 34
+    },
+    {
+      "frame": 119,
+      "date": "2026-12-16",
+      "image": "assets/img/f0119.jpg",
+      "alt": "A crocheted doll made of cotton thread, with a white face, a smiling mouth sewn in black, and two black bead eyes.",
+      "from": 118,
+      "caption": "A crocheted doll made of cotton thread, with a white face, a smiling mouth sewn in black, and two black bead eyes. It wears a red crocheted coat with long sleeves, navy cuffs and collar, and three large pale buttons, over an orange ruffled skirt and navy crocheted boots that reach the lower legs. It is upright and centered, with its arms hanging at its sides, facing the camera directly. A narrow corridor with red walls and a red reflective floor, with pale metal railings running along both sides and recessed rectangular panels overhead. Even, hard white illumination from the overhead panels, with red reflections across the walls and floor. Crocheted cotton thread, plastic buttons, painted red panels, and metal railings.",
+      "anomaly": "",
+      "text": 0.37,
+      "image_distance": 27.6,
+      "seed_text": 0.0686,
+      "seed_image": 23
     }
   ]
 }
