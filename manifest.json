@@ -1555,6 +1555,19 @@
       "image_distance": 27.6,
       "seed_text": 0.0686,
       "seed_image": 23
+    },
+    {
+      "frame": 120,
+      "date": "2026-12-17",
+      "image": "assets/img/f0120.jpg",
+      "alt": "A hand-stitched yarn doll with a round white head, shoe-button eyes and a stitched smile, standing in a corridor.",
+      "from": 119,
+      "caption": "A hand-stitched yarn doll with a round white head, shoe-button eyes and a stitched smile, standing in a corridor. It wears a red knitted cap, a red buttoned jacket with navy collar and navy cuffs, a ruffled orange skirt, and navy boots that reach up the lower legs. It stands upright with its arms hanging loosely at its sides, looking straight toward the viewer from the middle of the walkway. The light is soft and white and comes from the wall panels and the strip at the far end, and it casts no hard shadows on the doll. Cotton yarn in red, white, navy and orange, three white buttons, glossy red lacquered walls and floor, and pale cream-colored railing posts.",
+      "anomaly": "The jacket is fastened with three large white sewn-on buttons, and the doll stands between two white railings in a corridor of glossy red walls with blank white rectangular panels set at an angle.",
+      "text": 0.385,
+      "image_distance": 27.8,
+      "seed_text": 0.1286,
+      "seed_image": 26
     }
   ]
 }

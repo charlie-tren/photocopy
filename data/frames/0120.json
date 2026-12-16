@@ -1,0 +1,24 @@
+{
+  "n": 120,
+  "date": "2026-12-17",
+  "withheld": "setting",
+  "description": {
+    "subject": "A hand-stitched yarn doll with a round white head, shoe-button eyes and a stitched smile, standing in a corridor.",
+    "covering": "It wears a red knitted cap, a red buttoned jacket with navy collar and navy cuffs, a ruffled orange skirt, and navy boots that reach up the lower legs.",
+    "posture": "It stands upright with its arms hanging loosely at its sides, looking straight toward the viewer from the middle of the walkway.",
+    "setting": "",
+    "light": "The light is soft and white and comes from the wall panels and the strip at the far end, and it casts no hard shadows on the doll.",
+    "materials": "Cotton yarn in red, white, navy and orange, three white buttons, glossy red lacquered walls and floor, and pale cream-colored railing posts.",
+    "anomaly": "The jacket is fastened with three large white sewn-on buttons, and the doll stands between two white railings in a corridor of glossy red walls with blank white rectangular panels set at an angle."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A hand-stitched yarn doll with a round white head, shoe-button eyes and a stitched smile, standing in a corridor., wearing It wears a red knitted cap, a red buttoned jacket with navy collar and navy cuffs, a ruffled orange skirt, and navy boots that reach up the lower legs., It stands upright with its arms hanging loosely at its sides, looking straight toward the viewer from the middle of the walkway.. Light: The light is soft and white and comes from the wall panels and the strip at the far end, and it casts no hard shadows on the doll. Materials: Cotton yarn in red, white, navy and orange, three white buttons, glossy red lacquered walls and floor, and pale cream-colored railing posts. The jacket is fastened with three large white sewn-on buttons, and the doll stands between two white railings in a corridor of glossy red walls with blank white rectangular panels set at an angle. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0120.jpg",
+  "dhash": "4007580025361539849",
+  "reading": {
+    "text": 0.385,
+    "image": 27.8,
+    "subject": 0.8,
+    "subject_word": "standing",
+    "n": 5
+  }
+}
