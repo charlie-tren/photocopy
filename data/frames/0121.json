@@ -1,0 +1,24 @@
+{
+  "n": 121,
+  "date": "2026-12-18",
+  "withheld": "light",
+  "description": {
+    "subject": "A hand-stitched yarn doll with a round head, a stitched smile and long thin limbs.",
+    "covering": "A red knit hat with a pom-pom, a red knit jacket with dark blue collar, cuffs, pockets and placket, an orange ruffled skirt, and dark blue knit boots.",
+    "posture": "It stays on its feet with legs side by side and hands loose at its sides, facing the camera directly.",
+    "setting": "A narrow glossy red hallway with blank framed panels on both walls and low cream-colored fences with round finials running along each side of the floor.",
+    "light": "",
+    "materials": "Knitted wool yarn, shiny red lacquered walls and floor, painted wooden fence posts, and round plastic discs used as fasteners.",
+    "anomaly": "Three large round, pale, four-hole fasteners run down the dark blue placket of the doll's red jacket, and the hallway has low finial-topped fences along the floor on both sides."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A hand-stitched yarn doll with a round head, a stitched smile and long thin limbs., wearing A red knit hat with a pom-pom, a red knit jacket with dark blue collar, cuffs, pockets and placket, an orange ruffled skirt, and dark blue knit boots., It stays on its feet with legs side by side and hands loose at its sides, facing the camera directly.. A narrow glossy red hallway with blank framed panels on both walls and low cream-colored fences with round finials running along each side of the floor. Materials: Knitted wool yarn, shiny red lacquered walls and floor, painted wooden fence posts, and round plastic discs used as fasteners. Three large round, pale, four-hole fasteners run down the dark blue placket of the doll's red jacket, and the hallway has low finial-topped fences along the floor on both sides. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0121.jpg",
+  "dhash": "13020065507803959440",
+  "reading": {
+    "text": 0.4115,
+    "image": 26.0,
+    "subject": 0.8,
+    "subject_word": "doll",
+    "n": 5
+  }
+}

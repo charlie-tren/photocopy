@@ -1568,6 +1568,19 @@
       "image_distance": 27.8,
       "seed_text": 0.1286,
       "seed_image": 26
+    },
+    {
+      "frame": 121,
+      "date": "2026-12-18",
+      "image": "assets/img/f0121.jpg",
+      "alt": "A hand-stitched yarn doll with a round head, a stitched smile and long thin limbs.",
+      "from": 120,
+      "caption": "A hand-stitched yarn doll with a round head, a stitched smile and long thin limbs. A red knit hat with a pom-pom, a red knit jacket with dark blue collar, cuffs, pockets and placket, an orange ruffled skirt, and dark blue knit boots. It stays on its feet with legs side by side and hands loose at its sides, facing the camera directly. A narrow glossy red hallway with blank framed panels on both walls and low cream-colored fences with round finials running along each side of the floor. Knitted wool yarn, shiny red lacquered walls and floor, painted wooden fence posts, and round plastic discs used as fasteners.",
+      "anomaly": "Three large round, pale, four-hole fasteners run down the dark blue placket of the doll's red jacket, and the hallway has low finial-topped fences along the floor on both sides.",
+      "text": 0.4115,
+      "image_distance": 26.0,
+      "seed_text": 0.0653,
+      "seed_image": 32
     }
   ]
 }
