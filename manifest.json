@@ -1581,6 +1581,19 @@
       "image_distance": 26.0,
       "seed_text": 0.0653,
       "seed_image": 32
+    },
+    {
+      "frame": 122,
+      "date": "2026-12-19",
+      "image": "assets/img/f0122.jpg",
+      "alt": "A crocheted yarn figure with a round tan face, embroidered smile and thin tan limbs, shaped like a girl.",
+      "from": 121,
+      "caption": "A crocheted yarn figure with a round tan face, embroidered smile and thin tan limbs, shaped like a girl. A red knit bobble hat, a red knit coat with dark blue collar, cuffs, pockets and hem fastened by three round wooden toggles, a frilled tangerine skirt, and thick dark blue knit boots. Standing upright on the tiled floor with its arms hanging straight down, facing the camera. A narrow hallway with glossy red panels, wood-framed pictures, a pale tiled floor and a closed pale door at the far end. Soft, even white light from ceiling panels overhead, with a faint warm cast reflected from the red surfaces and glossy highlights on the floor.",
+      "anomaly": "A row of pale turned-wood posts on square bases runs down the right side of the floor, shrinking in size toward the far door.",
+      "text": 0.3642,
+      "image_distance": 27.8,
+      "seed_text": 0.1071,
+      "seed_image": 28
     }
   ]
 }

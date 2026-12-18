@@ -1,0 +1,24 @@
+{
+  "n": 122,
+  "date": "2026-12-19",
+  "withheld": "materials",
+  "description": {
+    "subject": "A crocheted yarn figure with a round tan face, embroidered smile and thin tan limbs, shaped like a girl.",
+    "covering": "A red knit bobble hat, a red knit coat with dark blue collar, cuffs, pockets and hem fastened by three round wooden toggles, a frilled tangerine skirt, and thick dark blue knit boots.",
+    "posture": "Standing upright on the tiled floor with its arms hanging straight down, facing the camera.",
+    "setting": "A narrow hallway with glossy red panels, wood-framed pictures, a pale tiled floor and a closed pale door at the far end.",
+    "light": "Soft, even white light from ceiling panels overhead, with a faint warm cast reflected from the red surfaces and glossy highlights on the floor.",
+    "materials": "",
+    "anomaly": "A row of pale turned-wood posts on square bases runs down the right side of the floor, shrinking in size toward the far door."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn figure with a round tan face, embroidered smile and thin tan limbs, shaped like a girl., wearing A red knit bobble hat, a red knit coat with dark blue collar, cuffs, pockets and hem fastened by three round wooden toggles, a frilled tangerine skirt, and thick dark blue knit boots., Standing upright on the tiled floor with its arms hanging straight down, facing the camera.. A narrow hallway with glossy red panels, wood-framed pictures, a pale tiled floor and a closed pale door at the far end. Light: Soft, even white light from ceiling panels overhead, with a faint warm cast reflected from the red surfaces and glossy highlights on the floor. A row of pale turned-wood posts on square bases runs down the right side of the floor, shrinking in size toward the far door. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0122.jpg",
+  "dhash": "3941974296738319822",
+  "reading": {
+    "text": 0.3642,
+    "image": 27.8,
+    "subject": 0.8,
+    "subject_word": "smile",
+    "n": 5
+  }
+}
