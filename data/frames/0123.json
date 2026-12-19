@@ -1,0 +1,24 @@
+{
+  "n": 123,
+  "date": "2026-12-20",
+  "withheld": "posture",
+  "description": {
+    "subject": "A hand-stitched yarn figure in tan thread with embroidered eyes and round pink cheek patches, standing upright with its feet apart.",
+    "covering": "A red knit cap with a pom-pom on top, a red knit coat with a folded collar, navy trim and navy cuffs, two navy patch pockets, a gathered red flounce at the hips, and navy knit boots that reach above the ankle.",
+    "posture": "",
+    "setting": "A hallway with glossy red walls, gilt-framed pictures on the left, a cream baluster railing on the right, and a polished tiled floor.",
+    "light": "Soft overhead light from ceiling fixtures, neutral to slightly warm, with bright reflections on the glossy walls and floor.",
+    "materials": "Knitted and stitched yarn, gold-toned wood and metal picture frames, lacquered red wall paint, glazed floor tile.",
+    "anomaly": "Two gold-coloured toggle fasteners on looped cords close the front of the yarn coat, each with a small matching gold disc on the pocket below it."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A hand-stitched yarn figure in tan thread with embroidered eyes and round pink cheek patches, standing upright with its feet apart., wearing A red knit cap with a pom-pom on top, a red knit coat with a folded collar, navy trim and navy cuffs, two navy patch pockets, a gathered red flounce at the hips, and navy knit boots that reach above the ankle.. A hallway with glossy red walls, gilt-framed pictures on the left, a cream baluster railing on the right, and a polished tiled floor. Light: Soft overhead light from ceiling fixtures, neutral to slightly warm, with bright reflections on the glossy walls and floor. Materials: Knitted and stitched yarn, gold-toned wood and metal picture frames, lacquered red wall paint, glazed floor tile. Two gold-coloured toggle fasteners on looped cords close the front of the yarn coat, each with a small matching gold disc on the pocket below it. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0123.jpg",
+  "dhash": "7631751739733755076",
+  "reading": {
+    "text": 0.3444,
+    "image": 26.4,
+    "subject": 0.8,
+    "subject_word": "round",
+    "n": 5
+  }
+}
