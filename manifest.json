@@ -1607,6 +1607,19 @@
       "image_distance": 26.4,
       "seed_text": 0.0397,
       "seed_image": 27
+    },
+    {
+      "frame": 124,
+      "date": "2026-12-21",
+      "image": "assets/img/f0124.jpg",
+      "alt": "A crocheted doll made of tan stitched thread with embroidered eyes, a small smiling mouth and pink cheek patches.",
+      "from": 123,
+      "caption": "A crocheted doll made of tan stitched thread with embroidered eyes, a small smiling mouth and pink cheek patches. A red crocheted bobble hat, a red textured coat with a wide collar edged in dark blue, two gold buttons, a gold-and-red twisted cord, dark blue patch pockets, a red ruffled hem trimmed in dark blue, and dark blue ribbed leg warmers over the ankles. Standing straight on two rounded feet with arms hanging at its sides, facing the camera directly. A long gallery corridor with deep red walls, gilt-framed paintings on the left, and a white balustrade with turned posts on the right. Soft, even, warm white light from recessed ceiling spots, with reflections of it on the tiles. Crocheted thread, gold-painted carved wood frames, polished tile, and white painted balusters.",
+      "anomaly": "",
+      "text": 0.3273,
+      "image_distance": 26.8,
+      "seed_text": 0.104,
+      "seed_image": 18
     }
   ]
 }

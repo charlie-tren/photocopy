@@ -1,0 +1,24 @@
+{
+  "n": 124,
+  "date": "2026-12-21",
+  "withheld": "anomaly",
+  "description": {
+    "subject": "A crocheted doll made of tan stitched thread with embroidered eyes, a small smiling mouth and pink cheek patches.",
+    "covering": "A red crocheted bobble hat, a red textured coat with a wide collar edged in dark blue, two gold buttons, a gold-and-red twisted cord, dark blue patch pockets, a red ruffled hem trimmed in dark blue, and dark blue ribbed leg warmers over the ankles.",
+    "posture": "Standing straight on two rounded feet with arms hanging at its sides, facing the camera directly.",
+    "setting": "A long gallery corridor with deep red walls, gilt-framed paintings on the left, and a white balustrade with turned posts on the right.",
+    "light": "Soft, even, warm white light from recessed ceiling spots, with reflections of it on the tiles.",
+    "materials": "Crocheted thread, gold-painted carved wood frames, polished tile, and white painted balusters.",
+    "anomaly": ""
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted doll made of tan stitched thread with embroidered eyes, a small smiling mouth and pink cheek patches., wearing A red crocheted bobble hat, a red textured coat with a wide collar edged in dark blue, two gold buttons, a gold-and-red twisted cord, dark blue patch pockets, a red ruffled hem trimmed in dark blue, and dark blue ribbed leg warmers over the ankles., Standing straight on two rounded feet with arms hanging at its sides, facing the camera directly.. A long gallery corridor with deep red walls, gilt-framed paintings on the left, and a white balustrade with turned posts on the right. Light: Soft, even, warm white light from recessed ceiling spots, with reflections of it on the tiles. Materials: Crocheted thread, gold-painted carved wood frames, polished tile, and white painted balusters. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0124.jpg",
+  "dhash": "16773917176494869708",
+  "reading": {
+    "text": 0.3273,
+    "image": 26.8,
+    "subject": 0.8,
+    "subject_word": "round",
+    "n": 5
+  }
+}
