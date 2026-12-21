@@ -82,7 +82,7 @@ def test_describer_runs_on_sonnet(live, monkeypatch):
     except Exception:                                 # noqa: BLE001
         pass   # the stub reply is not a description; the model is what is checked
     path, kw = live.calls[0]
-    assert path == "beta" and kw["model"] == "claude-sonnet-5-5"
+    assert path == "beta" and kw["model"] == "claude-sonnet-5-6"
     assert kw["fallbacks"] == "default" and "temperature" not in kw
 
 

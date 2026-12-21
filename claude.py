@@ -13,17 +13,17 @@ import anthropic
 
 #: tier -> (model, effort)
 TIERS = {
-    "write": ("claude-sonnet-5-5", "medium"),
+    "write": ("claude-sonnet-5-6", "medium"),
     "judge": ("claude-haiku-5-5", "medium"),
 }
 
 #: US$ per million tokens (input, output). Output includes thinking tokens.
 PRICES = {
-    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-sonnet-5-6": (2.00, 10.00),
     "claude-haiku-5-5": (0.10, 0.50),
 }
 
-#: Sonnet 5.5 re-runs a classifier decline server-side; Haiku 5.5 cannot.
+#: Sonnet 5.6 re-runs a classifier decline server-side; Haiku 5.5 cannot.
 _FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
 
