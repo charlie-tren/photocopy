@@ -1,0 +1,24 @@
+{
+  "n": 125,
+  "date": "2026-12-22",
+  "withheld": "setting",
+  "description": {
+    "subject": "A crocheted yarn figure in beige and red thread, stitched into a stuffed toy with a round head and a smiling embroidered mouth.",
+    "covering": "A red knitted overcoat with two gold buttons, patch pockets and a ruffled hem, a red bow-style scarf at the neck, a red pom-pom beanie, navy cuffs at the wrists, and navy leg warmers over red-soled booties.",
+    "posture": "Standing upright with feet side by side and hands hanging at its sides, turned toward the viewer.",
+    "setting": "",
+    "light": "Soft, even illumination from recessed ceiling spotlights above, neutral to warm white, with gentle reflections on the tile.",
+    "materials": "Crocheted wool yarn, polished marble tile, white painted balusters, and red wall fabric with gilded wooden picture frames.",
+    "anomaly": "Two round blush patches of pink thread on the cheeks, with a small pointed beige crocheted nose, set in a gallery corridor lined with gilt portraits."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn figure in beige and red thread, stitched into a stuffed toy with a round head and a smiling embroidered mouth., wearing A red knitted overcoat with two gold buttons, patch pockets and a ruffled hem, a red bow-style scarf at the neck, a red pom-pom beanie, navy cuffs at the wrists, and navy leg warmers over red-soled booties., Standing upright with feet side by side and hands hanging at its sides, turned toward the viewer.. Light: Soft, even illumination from recessed ceiling spotlights above, neutral to warm white, with gentle reflections on the tile. Materials: Crocheted wool yarn, polished marble tile, white painted balusters, and red wall fabric with gilded wooden picture frames. Two round blush patches of pink thread on the cheeks, with a small pointed beige crocheted nose, set in a gallery corridor lined with gilt portraits. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0125.jpg",
+  "dhash": "7605388762453691596",
+  "reading": {
+    "text": 0.3305,
+    "image": 22.6,
+    "subject": 0.8,
+    "subject_word": "embroidered",
+    "n": 5
+  }
+}
