@@ -1,0 +1,24 @@
+{
+  "n": 126,
+  "date": "2026-12-23",
+  "withheld": "light",
+  "description": {
+    "subject": "A doll crocheted from cream, red and navy fibre.",
+    "covering": "A red hood with two pompoms, a red scarf, a red coat-dress with three gold buttons and a fringed hem over a full-length cream crocheted suit, with navy cuffs, red mittens and red bow-topped shoes.",
+    "posture": "It is upright with its shoes slightly apart and its mittens lowered at its sides, facing the camera.",
+    "setting": "A long gallery corridor with a row of white columns and balusters on the left, a red wall of portraits in gilt surrounds on the right and recessed lamps overhead.",
+    "light": "",
+    "materials": "Crocheted fibre, veined marble tile, gilded moulding and white-painted columns.",
+    "anomaly": "A patch of short, upright red thread stripes sits on each side of the doll's stitch-line smile."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A doll crocheted from cream, red and navy fibre., wearing A red hood with two pompoms, a red scarf, a red coat-dress with three gold buttons and a fringed hem over a full-length cream crocheted suit, with navy cuffs, red mittens and red bow-topped shoes., It is upright with its shoes slightly apart and its mittens lowered at its sides, facing the camera.. A long gallery corridor with a row of white columns and balusters on the left, a red wall of portraits in gilt surrounds on the right and recessed lamps overhead. Materials: Crocheted fibre, veined marble tile, gilded moulding and white-painted columns. A patch of short, upright red thread stripes sits on each side of the doll's stitch-line smile. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0126.jpg",
+  "dhash": "2635956861761080524",
+  "reading": {
+    "text": 0.3225,
+    "image": 17.0,
+    "subject": 0.8,
+    "subject_word": "crocheted",
+    "n": 5
+  }
+}

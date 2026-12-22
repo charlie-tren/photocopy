@@ -1633,6 +1633,19 @@
       "image_distance": 22.6,
       "seed_text": 0.0611,
       "seed_image": 24
+    },
+    {
+      "frame": 126,
+      "date": "2026-12-23",
+      "image": "assets/img/f0126.jpg",
+      "alt": "A doll crocheted from cream, red and navy fibre.",
+      "from": 125,
+      "caption": "A doll crocheted from cream, red and navy fibre. A red hood with two pompoms, a red scarf, a red coat-dress with three gold buttons and a fringed hem over a full-length cream crocheted suit, with navy cuffs, red mittens and red bow-topped shoes. It is upright with its shoes slightly apart and its mittens lowered at its sides, facing the camera. A long gallery corridor with a row of white columns and balusters on the left, a red wall of portraits in gilt surrounds on the right and recessed lamps overhead. Crocheted fibre, veined marble tile, gilded moulding and white-painted columns.",
+      "anomaly": "A patch of short, upright red thread stripes sits on each side of the doll's stitch-line smile.",
+      "text": 0.3225,
+      "image_distance": 17.0,
+      "seed_text": 0.0469,
+      "seed_image": 21
     }
   ]
 }
