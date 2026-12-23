@@ -1,0 +1,24 @@
+{
+  "n": 127,
+  "date": "2026-12-24",
+  "withheld": "materials",
+  "description": {
+    "subject": "A doll made of cream, red and navy yarn in tight looped stitches, with glossy black bead eyes, stitched lashes, pink cheeks and a curved smile.",
+    "covering": "A red hood with a long fringed scarf, a long-sleeved cream jacket with a red lace hem and brass-coloured buttons, cream leggings to the ankle, red mittens with navy thumbs and cuffs, and navy shoes with red laces and bows.",
+    "posture": "It stands upright with its legs slightly apart and its arms hanging at its sides, turned toward the front with its head tilted a little.",
+    "setting": "It stands in a long corridor with a pale marble floor banded in dark red, a row of white columns on the left, and a crimson wall on the right hung with portraits in ornate yellow-metallic mouldings.",
+    "light": "Soft, warm-white light comes mainly from the left between the columns and from the front, leaving faint shadows and reflections on the polished floor.",
+    "materials": "",
+    "anomaly": "Two red yarn pompoms stick out from the top corners of the hood like a pair of bear ears."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A doll made of cream, red and navy yarn in tight looped stitches, with glossy black bead eyes, stitched lashes, pink cheeks and a curved smile., wearing A red hood with a long fringed scarf, a long-sleeved cream jacket with a red lace hem and brass-coloured buttons, cream leggings to the ankle, red mittens with navy thumbs and cuffs, and navy shoes with red laces and bows., It stands upright with its legs slightly apart and its arms hanging at its sides, turned toward the front with its head tilted a little.. It stands in a long corridor with a pale marble floor banded in dark red, a row of white columns on the left, and a crimson wall on the right hung with portraits in ornate yellow-metallic mouldings. Light: Soft, warm-white light comes mainly from the left between the columns and from the front, leaving faint shadows and reflections on the polished floor. Two red yarn pompoms stick out from the top corners of the hood like a pair of bear ears. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0127.jpg",
+  "dhash": "12962147840192990412",
+  "reading": {
+    "text": 0.3283,
+    "image": 13.2,
+    "subject": 0.8,
+    "subject_word": "stitched",
+    "n": 5
+  }
+}

@@ -1646,6 +1646,19 @@
       "image_distance": 17.0,
       "seed_text": 0.0469,
       "seed_image": 21
+    },
+    {
+      "frame": 127,
+      "date": "2026-12-24",
+      "image": "assets/img/f0127.jpg",
+      "alt": "A doll made of cream, red and navy yarn in tight looped stitches, with glossy black bead eyes, stitched lashes, pink cheeks and a curved smile.",
+      "from": 126,
+      "caption": "A doll made of cream, red and navy yarn in tight looped stitches, with glossy black bead eyes, stitched lashes, pink cheeks and a curved smile. A red hood with a long fringed scarf, a long-sleeved cream jacket with a red lace hem and brass-coloured buttons, cream leggings to the ankle, red mittens with navy thumbs and cuffs, and navy shoes with red laces and bows. It stands upright with its legs slightly apart and its arms hanging at its sides, turned toward the front with its head tilted a little. It stands in a long corridor with a pale marble floor banded in dark red, a row of white columns on the left, and a crimson wall on the right hung with portraits in ornate yellow-metallic mouldings. Soft, warm-white light comes mainly from the left between the columns and from the front, leaving faint shadows and reflections on the polished floor.",
+      "anomaly": "Two red yarn pompoms stick out from the top corners of the hood like a pair of bear ears.",
+      "text": 0.3283,
+      "image_distance": 13.2,
+      "seed_text": 0.0961,
+      "seed_image": 27
     }
   ]
 }
