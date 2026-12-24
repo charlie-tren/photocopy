@@ -1659,6 +1659,19 @@
       "image_distance": 13.2,
       "seed_text": 0.0961,
       "seed_image": 27
+    },
+    {
+      "frame": 128,
+      "date": "2026-12-25",
+      "image": "assets/img/f0128.jpg",
+      "alt": "A doll made of looped yarn, with straight blond fibre hair, dark round eyes and pink cheek patches, standing on its two feet with its arms at its sides.",
+      "from": 127,
+      "caption": "A doll made of looped yarn, with straight blond fibre hair, dark round eyes and pink cheek patches, standing on its two feet with its arms at its sides. It wears a red hood, a red scarf ending in a tassel, a cream long-sleeved knit jacket with two brass-coloured studs and a red openwork fringe at the hem, red mittens, cream leggings to the ankle, and navy shoes with red laces and cuffs. A long gallery passage with a row of pale columns on the left, a red wall of black-and-white portraits in ornately carved yellow-metallic frames on the right, and a glossy pale floor crossed by reddish stripes. Diffuse, gentle illumination falls mainly from the front and left, with a cream-yellow glow in the arched vault at the far end. Yarn, polished marble-like stone, carved frames with a yellow metallic finish, and painted column masonry.",
+      "anomaly": "A scalloped red openwork fringe with dangling yarn strands rings the bottom of the doll's jacket.",
+      "text": 0.33,
+      "image_distance": 17.2,
+      "seed_text": 0.0979,
+      "seed_image": 32
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "n": 128,
+  "date": "2026-12-25",
+  "withheld": "posture",
+  "description": {
+    "subject": "A doll made of looped yarn, with straight blond fibre hair, dark round eyes and pink cheek patches, standing on its two feet with its arms at its sides.",
+    "covering": "It wears a red hood, a red scarf ending in a tassel, a cream long-sleeved knit jacket with two brass-coloured studs and a red openwork fringe at the hem, red mittens, cream leggings to the ankle, and navy shoes with red laces and cuffs.",
+    "posture": "",
+    "setting": "A long gallery passage with a row of pale columns on the left, a red wall of black-and-white portraits in ornately carved yellow-metallic frames on the right, and a glossy pale floor crossed by reddish stripes.",
+    "light": "Diffuse, gentle illumination falls mainly from the front and left, with a cream-yellow glow in the arched vault at the far end.",
+    "materials": "Yarn, polished marble-like stone, carved frames with a yellow metallic finish, and painted column masonry.",
+    "anomaly": "A scalloped red openwork fringe with dangling yarn strands rings the bottom of the doll's jacket."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A doll made of looped yarn, with straight blond fibre hair, dark round eyes and pink cheek patches, standing on its two feet with its arms at its sides., wearing It wears a red hood, a red scarf ending in a tassel, a cream long-sleeved knit jacket with two brass-coloured studs and a red openwork fringe at the hem, red mittens, cream leggings to the ankle, and navy shoes with red laces and cuffs.. A long gallery passage with a row of pale columns on the left, a red wall of black-and-white portraits in ornately carved yellow-metallic frames on the right, and a glossy pale floor crossed by reddish stripes. Light: Diffuse, gentle illumination falls mainly from the front and left, with a cream-yellow glow in the arched vault at the far end. Materials: Yarn, polished marble-like stone, carved frames with a yellow metallic finish, and painted column masonry. A scalloped red openwork fringe with dangling yarn strands rings the bottom of the doll's jacket. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0128.jpg",
+  "dhash": "1882835652132506656",
+  "reading": {
+    "text": 0.33,
+    "image": 17.2,
+    "subject": 0.8,
+    "subject_word": "doll",
+    "n": 5
+  }
+}
