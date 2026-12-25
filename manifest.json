@@ -1672,6 +1672,19 @@
       "image_distance": 17.2,
       "seed_text": 0.0979,
       "seed_image": 32
+    },
+    {
+      "frame": 129,
+      "date": "2026-12-26",
+      "image": "assets/img/f0129.jpg",
+      "alt": "A crocheted yarn figure of a girl with straight blond fibre hair, a stitched smile and two round black beads above rosy cheek patches.",
+      "from": 128,
+      "caption": "A crocheted yarn figure of a girl with straight blond fibre hair, a stitched smile and two round black beads above rosy cheek patches. It wears a red hood, a thick red twisted scarf with a tassel, an ivory knit coat with long sleeves, four round brown toggles and a red fringed hem, red mittens, ivory knit leggings to the ankle and dark blue lace-up boots with red laces. It stands upright, facing the camera, with its arms angled slightly outward and its boots a small gap apart. It stands in a long arched hallway with a row of pale stone columns on the left, black-and-white portraits in gilded surrounds against red paint on the right, a painted and gilded vault overhead and a glossy stone floor that reflects the boots. Soft, diffuse, warm light falls mainly from the front and left, leaving faint shadows under the boots, with an amber glow in the far archway. Knitted and crocheted yarn, glossy marble, carved stone and gilded moulding.",
+      "anomaly": "",
+      "text": 0.3444,
+      "image_distance": 18.6,
+      "seed_text": 0.0967,
+      "seed_image": 28
     }
   ]
 }
