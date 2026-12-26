@@ -1,0 +1,24 @@
+{
+  "n": 130,
+  "date": "2026-12-27",
+  "withheld": "setting",
+  "description": {
+    "subject": "A knitted yarn figurine of a smiling girl with straight yellow-strand hair, black bead eyes and round red cheek patches.",
+    "covering": "A red knit hood, a thick red twisted-rope muffler with a tassel, a cream knit coat-dress with full-length sleeves, two wooden four-hole fasteners and two small pocket flaps, red mittens, cream knit leggings and blue-grey lace-up boots.",
+    "posture": "It stands upright facing the camera, feet slightly apart and mittened hands hanging just out from the coat, in the middle of a gallery hall.",
+    "setting": "",
+    "light": "Soft, warm light falls from the front and above, with a golden glow farther back down the hall and faint reflections on the floor.",
+    "materials": "Knitted yarn, wood, polished stone and gilded picture frames.",
+    "anomaly": "The coat-dress ends in a jagged zigzag hem edged with a wavy line of twisted red cord."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A knitted yarn figurine of a smiling girl with straight yellow-strand hair, black bead eyes and round red cheek patches., wearing A red knit hood, a thick red twisted-rope muffler with a tassel, a cream knit coat-dress with full-length sleeves, two wooden four-hole fasteners and two small pocket flaps, red mittens, cream knit leggings and blue-grey lace-up boots., It stands upright facing the camera, feet slightly apart and mittened hands hanging just out from the coat, in the middle of a gallery hall.. Light: Soft, warm light falls from the front and above, with a golden glow farther back down the hall and faint reflections on the floor. Materials: Knitted yarn, wood, polished stone and gilded picture frames. The coat-dress ends in a jagged zigzag hem edged with a wavy line of twisted red cord. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0130.jpg",
+  "dhash": "12360072714178186409",
+  "reading": {
+    "text": 0.359,
+    "image": 21.4,
+    "subject": 0.8,
+    "subject_word": "yarn",
+    "n": 5
+  }
+}

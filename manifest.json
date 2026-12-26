@@ -1685,6 +1685,19 @@
       "image_distance": 18.6,
       "seed_text": 0.0967,
       "seed_image": 28
+    },
+    {
+      "frame": 130,
+      "date": "2026-12-27",
+      "image": "assets/img/f0130.jpg",
+      "alt": "A knitted yarn figurine of a smiling girl with straight yellow-strand hair, black bead eyes and round red cheek patches.",
+      "from": 129,
+      "caption": "A knitted yarn figurine of a smiling girl with straight yellow-strand hair, black bead eyes and round red cheek patches. A red knit hood, a thick red twisted-rope muffler with a tassel, a cream knit coat-dress with full-length sleeves, two wooden four-hole fasteners and two small pocket flaps, red mittens, cream knit leggings and blue-grey lace-up boots. It stands upright facing the camera, feet slightly apart and mittened hands hanging just out from the coat, in the middle of a gallery hall. Soft, warm light falls from the front and above, with a golden glow farther back down the hall and faint reflections on the floor. Knitted yarn, wood, polished stone and gilded picture frames.",
+      "anomaly": "The coat-dress ends in a jagged zigzag hem edged with a wavy line of twisted red cord.",
+      "text": 0.359,
+      "image_distance": 21.4,
+      "seed_text": 0.0197,
+      "seed_image": 21
     }
   ]
 }
