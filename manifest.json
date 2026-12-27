@@ -1698,6 +1698,19 @@
       "image_distance": 21.4,
       "seed_text": 0.0197,
       "seed_image": 21
+    },
+    {
+      "frame": 131,
+      "date": "2026-12-28",
+      "image": "assets/img/f0131.jpg",
+      "alt": "A crocheted and knitted doll with straight golden-yellow strand hair, round dark bead-like eyes, stitched lashes, a stitched smile and two red circular cheek patches.",
+      "from": 130,
+      "caption": "A crocheted and knitted doll with straight golden-yellow strand hair, round dark bead-like eyes, stitched lashes, a stitched smile and two red circular cheek patches. A red knitted beanie, a thick braided red neck wrap with tasselled ends, a long-sleeved ivory ribbed button-front coat with two flap pockets, red knitted gloves, ribbed ivory leggings to the ankles and blue-grey knitted lace-up boots with pale soles. It stands straight, facing the camera, with its arms hanging at its sides and its feet side by side. A long indoor corridor with pale pink walls hung with gilt-framed paintings, wooden doorways, round ceiling lights and a glossy tan walkway that reflects the doll and frames. Knitted wool, wooden buttons, gilded picture frames and a polished reflective ground surface.",
+      "anomaly": "A red crocheted zigzag border with pointed scallops runs along the bottom edge of the ivory coat.",
+      "text": 0.3646,
+      "image_distance": 25.6,
+      "seed_text": 0.0961,
+      "seed_image": 39
     }
   ]
 }
