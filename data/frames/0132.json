@@ -1,0 +1,24 @@
+{
+  "n": 132,
+  "date": "2026-12-29",
+  "withheld": "materials",
+  "description": {
+    "subject": "A crocheted yarn figurine of a smiling girl with straight orange yarn hair, glossy bead eyes and round pink stitched patches on the face.",
+    "covering": "A red knitted hat, a red scarf with two tasselled cords, a white crocheted jacket with wrist-length sleeves, a cabled front band and two brown buttons, red crocheted gloves, white crocheted trousers and blue-grey lace-up crocheted boots.",
+    "posture": "It stands upright with its boots side by side and its hands hanging at its sides, facing the viewer.",
+    "setting": "A corridor with pale pink walls, wooden wainscoting, gilt-framed and wood-framed paintings, brown doorways and a polished beige floor with a red stripe down each side.",
+    "light": "Soft, warm-white light comes mainly from round ceiling fixtures overhead, with gentle frontal fill on the figurine and reflections on the floor.",
+    "materials": "",
+    "anomaly": "A band of scalloped red crochet lace stretches across the floor behind the boots, with a small ball of red yarn resting against it to the right of the figurine."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn figurine of a smiling girl with straight orange yarn hair, glossy bead eyes and round pink stitched patches on the face., wearing A red knitted hat, a red scarf with two tasselled cords, a white crocheted jacket with wrist-length sleeves, a cabled front band and two brown buttons, red crocheted gloves, white crocheted trousers and blue-grey lace-up crocheted boots., It stands upright with its boots side by side and its hands hanging at its sides, facing the viewer.. A corridor with pale pink walls, wooden wainscoting, gilt-framed and wood-framed paintings, brown doorways and a polished beige floor with a red stripe down each side. Light: Soft, warm-white light comes mainly from round ceiling fixtures overhead, with gentle frontal fill on the figurine and reflections on the floor. A band of scalloped red crochet lace stretches across the floor behind the boots, with a small ball of red yarn resting against it to the right of the figurine. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0132.jpg",
+  "dhash": "10290248693067689428",
+  "reading": {
+    "text": 0.3598,
+    "image": 29.4,
+    "subject": 1.0,
+    "subject_word": "hair",
+    "n": 5
+  }
+}
