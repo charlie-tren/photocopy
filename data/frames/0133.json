@@ -1,0 +1,24 @@
+{
+  "n": 133,
+  "date": "2026-12-30",
+  "withheld": "posture",
+  "description": {
+    "subject": "A crocheted wool doll with orange fibre strands on its head, black bead pupils and a stitched red smile, posed upright and facing the camera.",
+    "covering": "A red crocheted cap, a white long-sleeved coat with red trim and three brown buttons, a red tasselled scarf, red mittens, white crocheted legwear to the ankle and blue-grey crocheted boots with tied cords.",
+    "posture": "",
+    "setting": "A long corridor with cream walls, wooden wainscoting, dark panelled doors, framed pictures and two red openwork crocheted strips running along the tiles and joined by a third in front.",
+    "light": "Warm, soft light comes mainly from a ceiling lamp above and behind the doll, with a gentle fill from the front that leaves faint reflections beneath the boots.",
+    "materials": "Crocheted wool, dark and honey-coloured wood, smooth cream tile and brown buttons.",
+    "anomaly": "A ball of red wool wound at the end of a paper-wrapped cone lies on its side next to the boot on the left of the picture."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted wool doll with orange fibre strands on its head, black bead pupils and a stitched red smile, posed upright and facing the camera., wearing A red crocheted cap, a white long-sleeved coat with red trim and three brown buttons, a red tasselled scarf, red mittens, white crocheted legwear to the ankle and blue-grey crocheted boots with tied cords.. A long corridor with cream walls, wooden wainscoting, dark panelled doors, framed pictures and two red openwork crocheted strips running along the tiles and joined by a third in front. Light: Warm, soft light comes mainly from a ceiling lamp above and behind the doll, with a gentle fill from the front that leaves faint reflections beneath the boots. Materials: Crocheted wool, dark and honey-coloured wood, smooth cream tile and brown buttons. A ball of red wool wound at the end of a paper-wrapped cone lies on its side next to the boot on the left of the picture. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0133.jpg",
+  "dhash": "12867287547906888756",
+  "reading": {
+    "text": 0.3603,
+    "image": 28.8,
+    "subject": 0.8,
+    "subject_word": "bead",
+    "n": 5
+  }
+}

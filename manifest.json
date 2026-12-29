@@ -1724,6 +1724,19 @@
       "image_distance": 29.4,
       "seed_text": 0.0599,
       "seed_image": 28
+    },
+    {
+      "frame": 133,
+      "date": "2026-12-30",
+      "image": "assets/img/f0133.jpg",
+      "alt": "A crocheted wool doll with orange fibre strands on its head, black bead pupils and a stitched red smile, posed upright and facing the camera.",
+      "from": 132,
+      "caption": "A crocheted wool doll with orange fibre strands on its head, black bead pupils and a stitched red smile, posed upright and facing the camera. A red crocheted cap, a white long-sleeved coat with red trim and three brown buttons, a red tasselled scarf, red mittens, white crocheted legwear to the ankle and blue-grey crocheted boots with tied cords. A long corridor with cream walls, wooden wainscoting, dark panelled doors, framed pictures and two red openwork crocheted strips running along the tiles and joined by a third in front. Warm, soft light comes mainly from a ceiling lamp above and behind the doll, with a gentle fill from the front that leaves faint reflections beneath the boots. Crocheted wool, dark and honey-coloured wood, smooth cream tile and brown buttons.",
+      "anomaly": "A ball of red wool wound at the end of a paper-wrapped cone lies on its side next to the boot on the left of the picture.",
+      "text": 0.3603,
+      "image_distance": 28.8,
+      "seed_text": 0.0392,
+      "seed_image": 27
     }
   ]
 }
