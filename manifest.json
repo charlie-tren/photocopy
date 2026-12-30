@@ -1737,6 +1737,19 @@
       "image_distance": 28.8,
       "seed_text": 0.0392,
       "seed_image": 27
+    },
+    {
+      "frame": 134,
+      "date": "2026-12-31",
+      "image": "assets/img/f0134.jpg",
+      "alt": "a doll made of hook-stitched yarn, with a cream head, glossy button-like pupils, a knobbed nose and a smile sewn in red thread",
+      "from": 133,
+      "caption": "A doll made of hook-stitched yarn, with a cream head, glossy button-like pupils, a knobbed nose and a smile sewn in red thread. A red knitted hood-style hat, a red tasselled scarf, a long-sleeved white tunic with three bronze buttons and a looped red hem, red mittens, white leggings and grey lace-tied booties. It stands upright on both feet with its arms hanging at its sides, its front turned toward the viewer. A corridor with cream walls, brown wooden doors, framed pictures, red fringed trim and a pale tiled floor, where a cream cone wrapped in grey knit and red cord lies on a red lace strip in front of the doll. Warm yellow light comes from a three-shade chandelier and wall lamps overhead, with soft-edged shadows and a brighter wash across the front of the doll and the floor. Yarn, polished wood, glazed floor tile and smooth cream leather-like sheeting.",
+      "anomaly": "",
+      "text": 0.3544,
+      "image_distance": 29.6,
+      "seed_text": 0.0961,
+      "seed_image": 32
     }
   ]
 }
