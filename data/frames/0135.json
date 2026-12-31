@@ -1,0 +1,24 @@
+{
+  "n": 135,
+  "date": "2027-01-01",
+  "withheld": "setting",
+  "description": {
+    "subject": "A crocheted yarn doll with a cream-white head, glossy black disc eyes, a small white nose and a stitch-line smile",
+    "covering": "A red ribbed hood-style hat with a pompom, a red twisted scarf with tassels, a long-sleeved cream crochet tunic with three round buttons and a red-and-white openwork hem, red mittens, and cream leggings to the ankle.",
+    "posture": "It is standing in the middle of a corridor, turned toward the camera, with its arms angled slightly out from its sides.",
+    "setting": "",
+    "light": "Diffuse yellow-amber illumination comes from a chandelier overhead and from wall sconces along both sides.",
+    "materials": "Crochet yarn, round buttons with a wood-like grain, glossy floor tile and panelled timber doors.",
+    "anomaly": "In front of the doll, a tapered cream crochet cone lies sideways on a red openwork runner, its wide end wrapped in ash-coloured cabled yarn and tied off with a looped red cord."
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A crocheted yarn doll with a cream-white head, glossy black disc eyes, a small white nose and a stitch-line smile, wearing A red ribbed hood-style hat with a pompom, a red twisted scarf with tassels, a long-sleeved cream crochet tunic with three round buttons and a red-and-white openwork hem, red mittens, and cream leggings to the ankle., It is standing in the middle of a corridor, turned toward the camera, with its arms angled slightly out from its sides.. Light: Diffuse yellow-amber illumination comes from a chandelier overhead and from wall sconces along both sides. Materials: Crochet yarn, round buttons with a wood-like grain, glossy floor tile and panelled timber doors. In front of the doll, a tapered cream crochet cone lies sideways on a red openwork runner, its wide end wrapped in ash-coloured cabled yarn and tied off with a looped red cord. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0135.jpg",
+  "dhash": "14901501789092326348",
+  "reading": {
+    "text": 0.354,
+    "image": 29.0,
+    "subject": 0.8,
+    "subject_word": "crocheted",
+    "n": 5
+  }
+}

@@ -1750,6 +1750,19 @@
       "image_distance": 29.6,
       "seed_text": 0.0961,
       "seed_image": 32
+    },
+    {
+      "frame": 135,
+      "date": "2027-01-01",
+      "image": "assets/img/f0135.jpg",
+      "alt": "A crocheted yarn doll with a cream-white head, glossy black disc eyes, a small white nose and a stitch-line smile",
+      "from": 134,
+      "caption": "A crocheted yarn doll with a cream-white head, glossy black disc eyes, a small white nose and a stitch-line smile. A red ribbed hood-style hat with a pompom, a red twisted scarf with tassels, a long-sleeved cream crochet tunic with three round buttons and a red-and-white openwork hem, red mittens, and cream leggings to the ankle. It is standing in the middle of a corridor, turned toward the camera, with its arms angled slightly out from its sides. Diffuse yellow-amber illumination comes from a chandelier overhead and from wall sconces along both sides. Crochet yarn, round buttons with a wood-like grain, glossy floor tile and panelled timber doors.",
+      "anomaly": "In front of the doll, a tapered cream crochet cone lies sideways on a red openwork runner, its wide end wrapped in ash-coloured cabled yarn and tied off with a looped red cord.",
+      "text": 0.354,
+      "image_distance": 29.0,
+      "seed_text": 0.0615,
+      "seed_image": 21
     }
   ]
 }
