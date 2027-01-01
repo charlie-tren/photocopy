@@ -1763,6 +1763,19 @@
       "image_distance": 29.0,
       "seed_text": 0.0615,
       "seed_image": 21
+    },
+    {
+      "frame": 136,
+      "date": "2027-01-02",
+      "image": "assets/img/f0136.jpg",
+      "alt": "A small figure of white and red knitted yarn, made as a smiling winter character with glossy black discs set above a stitched mouth",
+      "from": 135,
+      "caption": "A small figure of white and red knitted yarn, made as a smiling winter character with glossy black discs set above a stitched mouth. A red hooded hat with a pom-pom, a red fringed scarf, a long-sleeved white knit dress with three round brown cross-stitched fasteners and a red zigzag-patterned hem, red mittens, and white knit leggings to the ankle. It stands upright with its front turned toward the viewer and its mittened arms held slightly out from its sides. A long hotel-style hallway with dark panelled doors, cream-free pale yellow walls, lit wall sconces, a hanging light fixture, a glossy tiled floor and a red knitted runner. Knitted yarn, polished tile, dark varnished timber and metal light fittings.",
+      "anomaly": "A cone-shaped bundle of braided off-white yarn, tied with red and white cord ending in loose tassels, lies on its side across the red runner in front of the figure's feet.",
+      "text": 0.3733,
+      "image_distance": 29.2,
+      "seed_text": 0.0799,
+      "seed_image": 34
     }
   ]
 }

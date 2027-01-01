@@ -1,0 +1,24 @@
+{
+  "n": 136,
+  "date": "2027-01-02",
+  "withheld": "light",
+  "description": {
+    "subject": "A small figure of white and red knitted yarn, made as a smiling winter character with glossy black discs set above a stitched mouth",
+    "covering": "A red hooded hat with a pom-pom, a red fringed scarf, a long-sleeved white knit dress with three round brown cross-stitched fasteners and a red zigzag-patterned hem, red mittens, and white knit leggings to the ankle",
+    "posture": "It stands upright with its front turned toward the viewer and its mittened arms held slightly out from its sides",
+    "setting": "A long hotel-style hallway with dark panelled doors, cream-free pale yellow walls, lit wall sconces, a hanging light fixture, a glossy tiled floor and a red knitted runner",
+    "light": "",
+    "materials": "Knitted yarn, polished tile, dark varnished timber and metal light fittings",
+    "anomaly": "A cone-shaped bundle of braided off-white yarn, tied with red and white cord ending in loose tassels, lies on its side across the red runner in front of the figure's feet"
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A small figure of white and red knitted yarn, made as a smiling winter character with glossy black discs set above a stitched mouth, wearing A red hooded hat with a pom-pom, a red fringed scarf, a long-sleeved white knit dress with three round brown cross-stitched fasteners and a red zigzag-patterned hem, red mittens, and white knit leggings to the ankle, It stands upright with its front turned toward the viewer and its mittened arms held slightly out from its sides. A long hotel-style hallway with dark panelled doors, cream-free pale yellow walls, lit wall sconces, a hanging light fixture, a glossy tiled floor and a red knitted runner. Materials: Knitted yarn, polished tile, dark varnished timber and metal light fittings. A cone-shaped bundle of braided off-white yarn, tied with red and white cord ending in loose tassels, lies on its side across the red runner in front of the figure's feet. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0136.jpg",
+  "dhash": "8172741847828694679",
+  "reading": {
+    "text": 0.3733,
+    "image": 29.2,
+    "subject": 0.8,
+    "subject_word": "glossy",
+    "n": 5
+  }
+}
