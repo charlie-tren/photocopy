@@ -1776,6 +1776,19 @@
       "image_distance": 29.2,
       "seed_text": 0.0799,
       "seed_image": 34
+    },
+    {
+      "frame": 137,
+      "date": "2027-01-03",
+      "image": "assets/img/f0137.jpg",
+      "alt": "A knitted and crocheted yarn doll in the form of a snowman",
+      "from": 136,
+      "caption": "A knitted and crocheted yarn doll in the form of a snowman. A red hooded hat with a fluffy ivory pom-pom, a red fringed muffler, a ribbed ivory knit tunic with three dark wooden fasteners and a red zigzag hem, full sleeves ending in red mittens, and ivory knit leggings ending in red booties. It stands upright facing the camera, mittens held out low and booties together at the far end of a red knitted runner. A hotel-style hallway with a polished pale floor, dark wood panelling, yellow upper surfaces, lit sconces, a ceiling chandelier, and two large balls of ivory yarn behind the doll. Warm amber light, mostly soft, falls from the chandelier and the sconces on both flanks of the hallway, with gentle light from the front on the doll.",
+      "anomaly": "A twisted red-and-ivory cord looping beside the doll's mitten, near a thick red yarn tassel that rests on the floor and runner.",
+      "text": 0.3623,
+      "image_distance": 30.0,
+      "seed_text": 0.0214,
+      "seed_image": 28
     }
   ]
 }

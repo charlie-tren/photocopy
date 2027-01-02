@@ -1,0 +1,24 @@
+{
+  "n": 137,
+  "date": "2027-01-03",
+  "withheld": "materials",
+  "description": {
+    "subject": "A knitted and crocheted yarn doll in the form of a snowman",
+    "covering": "A red hooded hat with a fluffy ivory pom-pom, a red fringed muffler, a ribbed ivory knit tunic with three dark wooden fasteners and a red zigzag hem, full sleeves ending in red mittens, and ivory knit leggings ending in red booties",
+    "posture": "It stands upright facing the camera, mittens held out low and booties together at the far end of a red knitted runner",
+    "setting": "A hotel-style hallway with a polished pale floor, dark wood panelling, yellow upper surfaces, lit sconces, a ceiling chandelier, and two large balls of ivory yarn behind the doll",
+    "light": "Warm amber light, mostly soft, falls from the chandelier and the sconces on both flanks of the hallway, with gentle light from the front on the doll",
+    "materials": "",
+    "anomaly": "A twisted red-and-ivory cord looping beside the doll's mitten, near a thick red yarn tassel that rests on the floor and runner"
+  },
+  "prompt": "A photograph. Sharp focus, natural depth of field, no visible camera effects, no border, no frame. A knitted and crocheted yarn doll in the form of a snowman, wearing A red hooded hat with a fluffy ivory pom-pom, a red fringed muffler, a ribbed ivory knit tunic with three dark wooden fasteners and a red zigzag hem, full sleeves ending in red mittens, and ivory knit leggings ending in red booties, It stands upright facing the camera, mittens held out low and booties together at the far end of a red knitted runner. A hotel-style hallway with a polished pale floor, dark wood panelling, yellow upper surfaces, lit sconces, a ceiling chandelier, and two large balls of ivory yarn behind the doll. Light: Warm amber light, mostly soft, falls from the chandelier and the sconces on both flanks of the hallway, with gentle light from the front on the doll. A twisted red-and-ivory cord looping beside the doll's mitten, near a thick red yarn tassel that rests on the floor and runner. The figure has no anatomical detail of any kind: no rendered muscles, no buttocks, no chest or groin detail, blank and unmodelled wherever it is not covered. Whatever it wears covers it from neck to wrists to ankles: shoulders, arms, chest, back and midriff are all covered. Nothing sleeveless, no bare torso. Absolutely no text, no letters, no words, no captions, no numbers, no signature and no watermark anywhere in the image. No nudity, no bare skin, no bare torso or shoulders, nothing sexual, no anatomically detailed or lifelike body.",
+  "image": "assets/img/f0137.jpg",
+  "dhash": "8383829403894290520",
+  "reading": {
+    "text": 0.3623,
+    "image": 30.0,
+    "subject": 0.8,
+    "subject_word": "doll",
+    "n": 5
+  }
+}
